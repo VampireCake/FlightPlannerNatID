@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DevRes>
+	<Translations>
+		<Res id="appTitle" tr="Flight Planner"/>
+		<Res id="menuApp" tr="Aplikacija"/>
+		<Res id="menuPlan" tr="Plan"/>
+		<Res id="menuView" tr="Prikaz"/>
+		<Res id="menuExchange" tr="Izvoz i uvoz"/>
+		<Res id="menuHelp" tr="Pomoć"/>
+		<Res id="settings" tr="Postavke"/>
+		<Res id="quit" tr="Izlaz"/>
+		<Res id="planNew" tr="Novi plan"/>
+		<Res id="planOpen" tr="Otvori plan"/>
+		<Res id="planSaveAs" tr="Sačuvaj plan kao"/>
+		<Res id="planExample" tr="Otvori primjer"/>
+		<Res id="tbNew" tr="Novi"/>
+		<Res id="tbOpen" tr="Otvori"/>
+		<Res id="tbSaveAs" tr="Sačuvaj kao"/>
+		<Res id="tbPDF" tr="PDF"/>
+		<Res id="open" tr="Otvori"/>
+		<Res id="cities" tr="Gradovi"/>
+		<Res id="transport" tr="Prevoz"/>
+		<Res id="stays" tr="Smještaji"/>
+		<Res id="transfers" tr="Lokalni prevoz"/>
+		<Res id="trips" tr="Putovanja"/>
+		<Res id="map" tr="Karta"/>
+		<Res id="calendar" tr="Kalendar"/>
+		<Res id="tripPDF" tr="Izvještaj o putovanju (PDF)"/>
+		<Res id="mapPDF" tr="Karta kao PDF"/>
+		<Res id="exportTrips" tr="Izvezi rezultate pretrage (CSV)"/>
+		<Res id="exportTransports" tr="Izvezi prevoz (CSV)"/>
+		<Res id="planMine" tr="Otvori moj plan"/>
+		<Res id="copyPlan" tr="Kopiraj kod plana"/>
+		<Res id="copyTrip" tr="Kopiraj kod izabranog putovanja"/>
+		<Res id="pasteCode" tr="Uvezi iz koda"/>
+		<Res id="pasteCodeSave" tr="Sačuvaj primljeni plan kao"/>
+		<Res id="codeCopied" tr="Kod je kopiran"/>
+		<Res id="codeCopiedInfo" tr="Zalijepi ga u poruku. Primalac kopira tu poruku i u meniju Izvoz i uvoz bira Uvezi iz koda.
+Broj znakova:"/>
+		<Res id="codeHint" tr="Zalijepi primljenu poruku ili sam kod (Ctrl+V):"/>
+		<Res id="errCode" tr="Kod nije ispravan ili nije cijeli. Počinje sa PLAN1-."/>
+		<Res id="importTransports" tr="Uvezi prevoz (CSV)"/>
+		<Res id="guide" tr="Uputstvo"/>
+		<Res id="helpTitle" tr="Kako se koristi Flight Planner"/>
+		<Res id="helpInfo" tr="Klikni karticu da otvoriš taj ekran."/>
+		<Res id="helpBasic" tr="Osnovni koraci"/>
+		<Res id="helpOptional" tr="Po želji"/>
+		<Res id="helpView" tr="Pregled i dijeljenje"/>
+		<Res id="helpCities" tr="Izaberi grad iz kataloga, upiši okvirnu cijenu noćenja i klikni Dodaj. Kolona Stanje pokazuje šta gradu još nedostaje."/>
+		<Res id="helpTransport" tr="Unesi cijenu i datum polaska i povratka. Od i Do se popune sami, a mijenjaš ih samo ako ideš preko drugog aerodroma ili stanice."/>
+		<Res id="helpTrips" tr="Aplikacija spoji svaki polazak sa svakim povratkom i poreda putovanja po cijeni ili dužini. Klikni red da vidiš troškove. Putovanje možeš označiti kao omiljeno ili sačuvati kao PDF."/>
+		<Res id="helpStays" tr="Po želji dodaj konkretne hotele ili hostele. Kad postoje, koriste se umjesto okvirne cijene noćenja, i to najjeftiniji."/>
+		<Res id="helpTransfers" tr="Po želji dodaj put od aerodroma do smještaja, npr. autobus 559, s cijenom, vožnjom i čekanjem. Biraš šta je važnije: cijena, čekanje ili broj vozila."/>
+		<Res id="helpMap" tr="Prikazuje izabrano putovanje. Točkić miša približava, vučenje pomjera kartu, a Pokreni animaciju prikazuje put korak po korak."/>
+		<Res id="helpCalendar" tr="Pokazuje kojim danima imaš prevoz i koliko traje izabrano putovanje. Klikni dan da vidiš šta tada polazi."/>
+		<Res id="shareTitle" tr="Podijeli plan"/>
+		<Res id="helpShare" tr="U meniju Izvoz i uvoz izaberi Kopiraj kod plana i pošalji ga porukom. Primalac izabere Uvezi iz koda i plan mu se otvori kao poseban."/>
+		<Res id="aboutLine" tr="Flight Planner 1.0  ·  Projekat iz predmeta PZI  ·  Autor: Vedad Kozica, AE2"/>
+		<Res id="about" tr="O aplikaciji"/>
+		<Res id="language" tr="Jezik"/>
+		<Res id="homeCity" tr="Moj grad"/>
+		<Res id="homeCityTT" tr="Predlaže se kao polazište pri unosu prevoza"/>
+		<Res id="toolbarLabels" tr="Prikaži natpise na alatnoj traci"/>
+		<Res id="restartTitle" tr="Jezik je promijenjen"/>
+		<Res id="restartInfo" tr="Novi jezik se vidi nakon ponovnog pokretanja. Pokrenuti sada?"/>
+		<Res id="restartYes" tr="Pokreni ponovo"/>
+		<Res id="restartNo" tr="Kasnije"/>
+		<Res id="btnAdd" tr="Dodaj"/>
+		<Res id="btnAddTT" tr="Dodaje novi zapis s podacima iz forme"/>
+		<Res id="newRow" tr="+ Novi unos"/>
+		<Res id="btnUpdate" tr="Sačuvaj izmjenu"/>
+		<Res id="btnUpdateTT" tr="Mijenja zapis izabran u tabeli"/>
+		<Res id="btnDelete" tr="Obriši"/>
+		<Res id="btnDeleteTT" tr="Briše zapis izabran u tabeli"/>
+		<Res id="btnClear" tr="Očisti formu"/>
+		<Res id="btnClearTT" tr="Prazni polja za novi unos"/>
+		<Res id="statusAdded" tr="Zapis je dodan."/>
+		<Res id="statusUpdated" tr="Izmjena je sačuvana."/>
+		<Res id="statusDeleted" tr="Zapis je obrisan."/>
+		<Res id="deleteTitle" tr="Obrisati zapis?"/>
+		<Res id="deleteInfo" tr="Brisanje se ne može poništiti."/>
+		<Res id="deleteCityInfo" tr="Brišu se i sav prevoz, smještaji i lokalni prevoz za ovaj grad. Brisanje se ne može poništiti."/>
+		<Res id="deleteStayInfo" tr="Briše se i lokalni prevoz vezan za ovaj smještaj. Brisanje se ne može poništiti."/>
+		<Res id="errDatabase" tr="Izmjena nije upisana u bazu."/>
+		<Res id="errName" tr="Unesi naziv."/>
+		<Res id="errCityExists" tr="Taj grad je već u planu."/>
+		<Res id="errNoCity" tr="Prvo dodaj grad na ekranu Gradovi."/>
+		<Res id="errPlaces" tr="Unesi polazište i odredište."/>
+		<Res id="errDate" tr="Unesi ispravan datum."/>
+		<Res id="errPrice" tr="Cijena karte mora biti veća od nule."/>
+		<Res id="errMinutes" tr="Unesi trajanje vožnje u minutama."/>
+		<Res id="errNights" tr="Najmanji broj noćenja je veći od najvećeg."/>
+		<Res id="errDateRange" tr="Najkasniji povratak mora biti poslije najranijeg polaska."/>
+		<Res id="errOpenTitle" tr="Plan nije otvoren"/>
+		<Res id="errOpenInfo" tr="Datoteka nije plan ove aplikacije ili se ne može čitati."/>
+		<Res id="typePlan" tr="Plan putovanja"/>
+		<Res id="typeCSV" tr="CSV tabela"/>
+		<Res id="typePDF" tr="PDF dokument"/>
+		<Res id="errSaveFile" tr="Datoteka nije sačuvana"/>
+		<Res id="fileSaved" tr="Datoteka je sačuvana"/>
+		<Res id="importedRows" tr="Dodano opcija prevoza:"/>
+		<Res id="importBadLines" tr="Preskočeni neispravni redovi:"/>
+		<Res id="step1" tr="Korak 1 od 3: izaberi grad iz kataloga, upiši cijenu noćenja i klikni Dodaj."/>
+		<Res id="step2" tr="Korak 2 od 3: u Prevozu dodaj polazak i povratak za svoj grad."/>
+		<Res id="step3" tr="Korak 3 od 3: uporedi prijedloge u Putovanjima. Dodaj još gradova ili opcija za više izbora."/>
+		<Res id="openCities" tr="Otvori Gradove"/>
+		<Res id="openTransport" tr="Otvori Prevoz"/>
+		<Res id="openTrips" tr="Otvori Putovanja"/>
+		<Res id="guideTitle" tr="Do prvog prijedloga u 3 koraka"/>
+		<Res id="guideStep1" tr="Dodaj grad"/>
+		<Res id="guideInfo1" tr="Gradovi: izaberi iz kataloga i upiši cijenu noćenja"/>
+		<Res id="guideStep2" tr="Dodaj polazak i povratak"/>
+		<Res id="guideInfo2" tr="Prevoz: oba se unose odjednom"/>
+		<Res id="guideStep3" tr="Uporedi putovanja"/>
+		<Res id="guideInfo3" tr="Ovdje se pojave prijedlozi, od najjeftinijeg"/>
+		<Res id="cityStatus" tr="Stanje"/>
+		<Res id="placeFrom" tr="Od (aerodrom, stanica)"/>
+		<Res id="placeTo" tr="Do (aerodrom, stanica)"/>
+		<Res id="routePlaceTT" tr="Tačno mjesto polaska ili dolaska, npr. Berlin BER. Može biti i drugi aerodrom, npr. Bergamo za Milano."/>
+		<Res id="cityStatusTT" tr="Pokazuje šta gradu još nedostaje. Kombinacija je jedan polazak spojen s jednim povratkom."/>
+		<Res id="cityReady" tr="Spremno, kombinacija:"/>
+		<Res id="cityNoPrice" tr="bez cijene noćenja"/>
+		<Res id="cityNoTransport" tr="Nedostaje prevoz"/>
+		<Res id="cityNoOutbound" tr="Nedostaje polazak"/>
+		<Res id="cityNoReturn" tr="Nedostaje povratak"/>
+		<Res id="cityWrongDates" tr="Svaki povratak je prije polaska"/>
+		<Res id="showPosition" tr="Prikaži koordinate (za grad koji nije u katalogu)"/>
+		<Res id="statusNoPosition" tr="Grad je dodan, ali nije u katalogu, pa se bez koordinata ne crta na karti."/>
+		<Res id="statusAddedBoth" tr="Polazak i povratak su dodani."/>
+		<Res id="withReturn" tr="Dodaj i povratak istom rutom"/>
+		<Res id="returnDate" tr="Datum povratka"/>
+		<Res id="returnTicket" tr="Povratna karta (EUR)"/>
+		<Res id="returnExtra" tr="Dodatno u povratku (EUR)"/>
+		<Res id="errReturnDate" tr="Povratak ne može biti prije polaska."/>
+		<Res id="errDuplicate" tr="Ista opcija je već unesena. Za još jedan povratak izaberi smjer Povratak."/>
+		<Res id="city" tr="Grad"/>
+		<Res id="country" tr="Država"/>
+		<Res id="note" tr="Napomena"/>
+		<Res id="nightPrice" tr="Cijena noćenja"/>
+		<Res id="nightPriceEUR" tr="Cijena noćenja (EUR)"/>
+		<Res id="nightPriceTT" tr="Okvirna cijena. Koristi se dok za grad ne uneseš konkretan smještaj."/>
+		<Res id="fromCatalog" tr="Iz kataloga"/>
+		<Res id="chooseCity" tr="Izaberi grad..."/>
+		<Res id="latitude" tr="Geografska širina"/>
+		<Res id="longitude" tr="Geografska dužina"/>
+		<Res id="showAllCities" tr="Prikaži sve gradove"/>
+		<Res id="direction" tr="Smjer"/>
+		<Res id="outbound" tr="Polazak"/>
+		<Res id="return" tr="Povratak"/>
+		<Res id="kind" tr="Vrsta"/>
+		<Res id="plane" tr="Avion"/>
+		<Res id="bus" tr="Autobus"/>
+		<Res id="train" tr="Voz"/>
+		<Res id="ship" tr="Brod"/>
+		<Res id="metro" tr="Metro"/>
+		<Res id="tram" tr="Tramvaj"/>
+		<Res id="taxi" tr="Taksi"/>
+		<Res id="walk" tr="Pješke"/>
+		<Res id="other" tr="Drugo"/>
+		<Res id="colFrom" tr="Polazište"/>
+		<Res id="colTo" tr="Odredište"/>
+		<Res id="date" tr="Datum"/>
+		<Res id="dateFormat" tr="Datum (dd.mm.gggg)"/>
+		<Res id="dates" tr="Datumi"/>
+		<Res id="ticket" tr="Karta"/>
+		<Res id="ticketEUR" tr="Cijena karte (EUR)"/>
+		<Res id="extra" tr="Dodatno"/>
+		<Res id="extraEUR" tr="Dodatni troškovi (EUR)"/>
+		<Res id="extraTT" tr="Prtljag, izbor sjedišta, rezervacija"/>
+		<Res id="total" tr="Ukupno"/>
+		<Res id="stay" tr="Smještaj"/>
+		<Res id="stayName" tr="Naziv smještaja"/>
+		<Res id="staysInfo" tr="Napredni unos: više alternativa za isti grad. Kad postoje, zamjenjuju okvirnu cijenu noćenja."/>
+		<Res id="stayEstimate" tr="Smještaj (okvirna cijena)"/>
+		<Res id="stayUnknown" tr="Smještaj nije unesen"/>
+		<Res id="stayUnknownInfo" tr="Ukupna cijena ne sadrži noćenje"/>
+		<Res id="anyStay" tr="Bilo koji smještaj"/>
+		<Res id="station" tr="Stanica"/>
+		<Res id="anyStation" tr="Bilo koja stanica"/>
+		<Res id="stationTT" tr="Aerodrom ili stanica kao u unosu prevoza. Prazno znači da vrijedi za svaku."/>
+		<Res id="line" tr="Linija"/>
+		<Res id="lineTT" tr="Npr. 559 ili 559 + U7. Znak + dodaje još jedno prevozno sredstvo."/>
+		<Res id="useFor" tr="Vrijedi za"/>
+		<Res id="useBoth" tr="Oba smjera"/>
+		<Res id="useArrival" tr="Dolazak"/>
+		<Res id="useDeparture" tr="Odlazak"/>
+		<Res id="price" tr="Cijena"/>
+		<Res id="priceEUR" tr="Cijena (EUR)"/>
+		<Res id="travel" tr="Vožnja"/>
+		<Res id="travelMin" tr="Vožnja (min)"/>
+		<Res id="waiting" tr="Čekanje"/>
+		<Res id="waitInline" tr="čekanje"/>
+		<Res id="waitMin" tr="Ukupno čekanje (min)"/>
+		<Res id="colWaiting" tr="Čekanje (min)"/>
+		<Res id="colVehicles" tr="Broj prevoznih sredstava"/>
+		<Res id="sortFirst" tr="Sortiraj prvo po"/>
+		<Res id="sortSecond" tr="zatim po"/>
+		<Res id="allCities" tr="Svi gradovi"/>
+		<Res id="earliest" tr="Najraniji polazak"/>
+		<Res id="latest" tr="Najkasniji povratak"/>
+		<Res id="minNights" tr="Najmanje noćenja"/>
+		<Res id="maxNights" tr="Najviše noćenja"/>
+		<Res id="maxCost" tr="Budžet (EUR)"/>
+		<Res id="maxCostTT" tr="Najveći ukupni trošak. 0 znači bez ograničenja."/>
+		<Res id="sortBy" tr="Poredaj po"/>
+		<Res id="transferBy" tr="Lokalni prevoz biraj po"/>
+		<Res id="useDates" tr="Ograniči datume"/>
+		<Res id="allStays" tr="Svi smještaji"/>
+		<Res id="useTransfers" tr="Uračunaj lokalni prevoz"/>
+		<Res id="onlyFavorites" tr="Samo omiljena"/>
+		<Res id="btnSearch" tr="Pretraži"/>
+		<Res id="btnSearchTT" tr="Primjenjuje filtere na sve kombinacije"/>
+		<Res id="btnFavorite" tr="Dodaj u omiljena"/>
+		<Res id="btnUnfavorite" tr="Ukloni iz omiljenih"/>
+		<Res id="btnFavoriteTT" tr="Omiljena putovanja se čuvaju u planu"/>
+		<Res id="btnMap" tr="Prikaži na karti"/>
+		<Res id="btnMapTT" tr="Prikazuje rutu izabranog putovanja"/>
+		<Res id="btnPDF" tr="PDF izvještaj"/>
+		<Res id="btnPDFTT" tr="Snima karticu izabranog putovanja kao PDF"/>
+		<Res id="sortCost" tr="Najniža cijena"/>
+		<Res id="sortLongest" tr="Najduži boravak"/>
+		<Res id="sortShortest" tr="Najkraći boravak"/>
+		<Res id="sortWaiting" tr="Najmanje čekanja"/>
+		<Res id="sortVehicles" tr="Najmanje vozila"/>
+		<Res id="nights" tr="Noćenja"/>
+		<Res id="foundTrips" tr="Broj prijedloga:"/>
+		<Res id="noTrips" tr="Nema putovanja za ove filtere. Provjeri datume, broj noćenja i da li grad ima i polazak i povratak."/>
+		<Res id="noFavorites" tr="Nema omiljenih putovanja za ove filtere."/>
+		<Res id="tripCard" tr="Kartica putovanja"/>
+		<Res id="noTripSelected" tr="Izaberi prijedlog putovanja u tabeli."/>
+		<Res id="costBreakdown" tr="Struktura troška"/>
+		<Res id="costTickets" tr="Karte"/>
+		<Res id="costExtras" tr="Dodatni troškovi"/>
+		<Res id="costLodging" tr="Smještaj"/>
+		<Res id="costTransfers" tr="Lokalni prevoz"/>
+		<Res id="colOutbound" tr="Datum polaska"/>
+		<Res id="colReturn" tr="Datum povratka"/>
+		<Res id="mapTrips" tr="Prijedlozi putovanja"/>
+		<Res id="mapMissing" tr="Nije u katalogu:"/>
+		<Res id="mapAll" tr="Cijela Evropa"/>
+		<Res id="mapTrip" tr="Izabrano putovanje"/>
+		<Res id="mapAnimate" tr="Pokreni animaciju"/>
+		<Res id="mapAnimateTT" tr="Prikazuje putovanje korak po korak"/>
+		<Res id="zoomIn" tr="Približi"/>
+		<Res id="zoomOut" tr="Udalji"/>
+		<Res id="previousMonth" tr="Prethodni mjesec"/>
+		<Res id="nextMonth" tr="Sljedeći mjesec"/>
+		<Res id="today" tr="Danas"/>
+		<Res id="selectedTrip" tr="Izabrano putovanje"/>
+		<Res id="noTransports" tr="nema unesenog prevoza"/>
+		<Res id="month1" tr="Januar"/>
+		<Res id="month2" tr="Februar"/>
+		<Res id="month3" tr="Mart"/>
+		<Res id="month4" tr="April"/>
+		<Res id="month5" tr="Maj"/>
+		<Res id="month6" tr="Juni"/>
+		<Res id="month7" tr="Juli"/>
+		<Res id="month8" tr="August"/>
+		<Res id="month9" tr="Septembar"/>
+		<Res id="month10" tr="Oktobar"/>
+		<Res id="month11" tr="Novembar"/>
+		<Res id="month12" tr="Decembar"/>
+		<Res id="weekday1" tr="pon"/>
+		<Res id="weekday2" tr="uto"/>
+		<Res id="weekday3" tr="sri"/>
+		<Res id="weekday4" tr="čet"/>
+		<Res id="weekday5" tr="pet"/>
+		<Res id="weekday6" tr="sub"/>
+		<Res id="weekday7" tr="ned"/>
+	</Translations>
+</DevRes>

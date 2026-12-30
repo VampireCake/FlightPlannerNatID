@@ -1,123 +1,65 @@
 #pragma once
-
+#include "MenuIDs.h"
 #include <gui/MenuBar.h>
 
-class FlightPlannerMenuBar : public gui::MenuBar
+class MenuBar : public gui::MenuBar
 {
+    gui::SubMenu _app;
+    gui::SubMenu _plan;
+    gui::SubMenu _view;
+    gui::SubMenu _exchange;
+    gui::SubMenu _help;
 public:
-    enum : td::BYTE
+    MenuBar()
+    : gui::MenuBar(5)
+    , _app(cMenuApp, tr("menuApp"), 3)
+    , _plan(cMenuPlan, tr("menuPlan"), 6)
+    , _view(cMenuView, tr("menuView"), static_cast<size_t>(PageID::Count))
+    , _exchange(cMenuExchange, tr("menuExchange"), 11)
+    , _help(cMenuHelp, tr("menuHelp"), 2)
     {
-        FlightsMenuID = 10,
-        CalendarMenuID = 20,
-        MapMenuID = 30,
-        ExportMenuID = 40,
-        TripsMenuID = 50,
-        LanguageMenuID = 60,
-        SettingsMenuID = 70,
-        HelpMenuID = 80,
-        DefaultRankingMenuID = 1,
-        LoadFlightsID = 1,
-        SaveFlightsID = 2,
-        AboutActionID = 1,
-        QuickGuideActionID = 2,
-        DefaultSortByCostID = 1,
-        DefaultSortLongestStayID = 2,
-        DefaultSortShortestStayID = 3,
-        FirstLanguageActionID = 10
-    };
+        auto& app = _app.getItems();
+        app[0].initAsActionItem(tr("settings"), cActSettings, ",");
+        app[1].initAsSeparator();
+        app[2].initAsQuitAppActionItem(tr("quit"), "q");
 
-private:
-    gui::SubMenu _flightsMenu;
-    gui::SubMenu _calendarMenu;
-    gui::SubMenu _mapMenu;
-    gui::SubMenu _exportMenu;
-    gui::SubMenu _tripsMenu;
-    gui::SubMenu _settingsMenu;
-    gui::SubMenu _helpMenu;
+        auto& plan = _plan.getItems();
+        plan[0].initAsActionItem(tr("planNew"), cActNew, "n");
+        plan[1].initAsActionItem(tr("planOpen"), cActOpen, "o");
+        plan[2].initAsActionItem(tr("planSaveAs"), cActSaveAs, "s");
+        plan[3].initAsSeparator();
+        plan[4].initAsActionItem(tr("planMine"), cActMine);
+        plan[5].initAsActionItem(tr("planExample"), cActExample);
 
-public:
-    FlightPlannerMenuBar()
-        : gui::MenuBar(7)
-        , _flightsMenu(FlightsMenuID, tr("menuFlights"), 2)
-        , _calendarMenu(CalendarMenuID, tr("menuCalendar"), 1)
-        , _mapMenu(MapMenuID, tr("menuMap"), 1)
-        , _exportMenu(ExportMenuID, tr("menuExport"), 2)
-        , _tripsMenu(TripsMenuID, tr("menuTrips"), 3)
-        , _settingsMenu(SettingsMenuID, tr("menuSettings"), 2)
-        , _helpMenu(HelpMenuID, tr("menuHelp"), 2)
-    {
-        auto& flightItems = _flightsMenu.getItems();
-        flightItems[0].initAsActionItem(tr("menuLoadFlights"), LoadFlightsID);
-        flightItems[1].initAsActionItem(tr("menuSaveFlights"), SaveFlightsID);
-
-        _calendarMenu.getItems()[0].initAsActionItem(tr("menuCalendarOpen"), 1);
-        _mapMenu.getItems()[0].initAsActionItem(tr("menuMapOpen"), 1);
-
-        auto& exportItems = _exportMenu.getItems();
-        exportItems[0].initAsActionItem(tr("menuExportCsv"), 1);
-        exportItems[1].initAsActionItem(tr("menuExportPdf"), 2);
-
-        auto& tripItems = _tripsMenu.getItems();
-        tripItems[0].initAsActionItem(tr("menuAllTrips"), 1);
-        tripItems[1].initAsActionItem(tr("menuSavedTrips"), 2);
-        tripItems[2].initAsActionItem(tr("menuFavoriteTrips"), 3);
-
-        auto& settingItems = _settingsMenu.getItems();
-        settingItems[0].initAsSubMenu(DefaultRankingMenuID, tr("menuDefaultRanking"), 3);
-        settingItems[1].initAsSubMenu(LanguageMenuID, tr("menuLanguage"), 5);
-
-        auto& rankingItems = settingItems[0].getItems();
-        rankingItems[0].initAsActionItem(tr("menuDefaultSortCost"), DefaultSortByCostID);
-        rankingItems[1].initAsActionItem(tr("menuDefaultSortLongest"), DefaultSortLongestStayID);
-        rankingItems[2].initAsActionItem(tr("menuDefaultSortShortest"), DefaultSortShortestStayID);
-        for (size_t i = 0; i < 3; ++i)
-            rankingItems[i].setAsCheckable(i == 0);
-
-        const auto& languages = getSupportedLanguages();
-        auto& languageItems = settingItems[1].getItems();
-        const int currentLanguageIndex = getTranslationLanguageIndex();
-        for (size_t i = 0; i < languages.size() && i < languageItems.size(); ++i)
+        static const char* const pages[] = { "trips", "cities", "transport", "stays", "transfers", "map", "calendar", "guide" };
+        auto& view = _view.getItems();
+        for (int i = 0; i < static_cast<int>(PageID::Count); ++i)
         {
-            const td::BYTE actionID = static_cast<td::BYTE>(FirstLanguageActionID + i);
-            languageItems[i].initAsActionItem(languages[i].getDescription(), actionID);
-            languageItems[i].setAsCheckable(static_cast<int>(i) == currentLanguageIndex);
+            const char shortCut[] = { static_cast<char>('1' + i), 0 };
+            view[i].initAsActionItem(tr(pages[i]), static_cast<td::BYTE>(i + 1), shortCut);
         }
 
-        auto& helpItems = _helpMenu.getItems();
-        helpItems[0].initAsActionItem(tr("menuQuickGuide"), QuickGuideActionID);
-        helpItems[1].initAsActionItem(tr("menuAbout"), AboutActionID);
+        auto& exchange = _exchange.getItems();
+        exchange[0].initAsActionItem(tr("tripPDF"), cActTripPDF, "p");
+        exchange[1].initAsActionItem(tr("mapPDF"), cActMapPDF);
+        exchange[2].initAsSeparator();
+        exchange[3].initAsActionItem(tr("exportTrips"), cActExportTrips);
+        exchange[4].initAsActionItem(tr("exportTransports"), cActExportTransports);
+        exchange[5].initAsSeparator();
+        exchange[6].initAsActionItem(tr("importTransports"), cActImportTransports);
+        exchange[7].initAsSeparator();
+        exchange[8].initAsActionItem(tr("copyPlan"), cActCopyPlan);
+        exchange[9].initAsActionItem(tr("copyTrip"), cActCopyTrip);
+        exchange[10].initAsActionItem(tr("pasteCode"), cActPasteCode);
 
-        _menus[0] = &_flightsMenu;
-        _menus[1] = &_calendarMenu;
-        _menus[2] = &_mapMenu;
-        _menus[3] = &_exportMenu;
-        _menus[4] = &_tripsMenu;
-        _menus[5] = &_settingsMenu;
-        _menus[6] = &_helpMenu;
-    }
+        auto& help = _help.getItems();
+        help[0].initAsActionItem(tr("guide"), cActGuide);
+        help[1].initAsActionItem(tr("about"), cActAbout);
 
-    void setSelectedLanguage(size_t languageIndex)
-    {
-        auto& languageItems = _settingsMenu.getItems()[1].getItems();
-        for (size_t i = 0; i < languageItems.size(); ++i)
-            languageItems[i].setChecked(i == languageIndex);
-    }
-
-    void setDefaultSortOrder(size_t sortIndex)
-    {
-        auto& settingItems = _settingsMenu.getItems()[0].getItems();
-        for (size_t i = 0; i < 3; ++i)
-            settingItems[i].setChecked(i == sortIndex);
-    }
-
-    size_t getLanguageIndex(const gui::ActionItem* selectedItem)
-    {
-        auto& languageItems = _settingsMenu.getItems()[1].getItems();
-        for (size_t i = 0; i < languageItems.size(); ++i)
-        {
-            if (selectedItem == &languageItems[i])
-                return i;
-        }
-        return languageItems.size();
+        _menus[0] = &_app;
+        _menus[1] = &_plan;
+        _menus[2] = &_view;
+        _menus[3] = &_exchange;
+        _menus[4] = &_help;
     }
 };

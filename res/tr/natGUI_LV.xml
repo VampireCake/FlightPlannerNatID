@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DevRes>
+	<Translations>
+		<Res id="@PI_DispName" tr="Nosaukums:"/>
+		<Res id="@PI_Maintainer" tr="Autors:"/>
+		<Res id="@PI_HomePage" tr="Mājaslapa:"/>
+		<Res id="@PI_Email" tr="E-pasts:"/>
+		<Res id="@PI_Version" tr="Versija:"/>
+		<Res id="@GUI.fdFileType" tr="Faila tips:"/>
+		<Res id="Ok" tr="Ok"/>
+		<Res id="Cancel" tr="Atcelt"/>
+		<Res id="@msgInfo" tr="Informācija"/>
+		<Res id="@msgWarning" tr="Brīdinājums"/>
+		<Res id="@msgError" tr="Kļūda"/>
+		<Res id="@AppMenu" tr="Application menu"/>
+		<Res id="@CTX.CloseAllOnLeft" tr="Close all to the left"/>
+		<Res id="@CTX.CloseAllOnRigh" tr="Close all to the right"/>
+		<Res id="@CTX.CloseAllButThi" tr="Close all but this"/>
+		<Res id="@CTX.CloseAll" tr="Close all"/>
+		<Res id="@CTX.TEExport2XML" tr="Eksportēt uz XML"/>
+		<Res id="@CTX.TEExport2TXT" tr="Eksportēt uz TXT"/>
+		<Res id="@CTX.TECopy" tr="Kopēt izvēlēto rindu"/>
+		<Res id="@TE.find:" tr="Find:"/>
+		<Res id="@TE.replace:" tr="Replace:"/>
+		<Res id="@TE.GoToLine:" tr="Go to line:"/>
+		<Res id="@TE.Info:" tr="Info:"/>
+		<Res id="@TE.LEfindTT" tr="Content to search for"/>
+		<Res id="@TE.BtnfindTT" tr="Find next one"/>
+		<Res id="@TE.replaceTT" tr="Content to be used for replacement"/>
+		<Res id="@TE.findAllTT" tr="Search from beggining after reaching last position"/>
+		<Res id="@TE.ReplaceTT" tr="Replace next one"/>
+		<Res id="@TE.ReplaceAllTT" tr="Replace all (from the document start to end)"/>
+		<Res id="@TE.GoToLineTT" tr="Go to the specified line in editor"/>
+		<Res id="@TE.found" tr="Found:"/>
+		<Res id="@TE.NotFound" tr="Nothing found"/>
+		<Res id="@TE.replaced" tr="Replaced"/>
+		<Res id="@TE.NotReplaced" tr="Nothing replaced"/>
+		<Res id="@TE.replacedAll:" tr="Replace all:"/>
+		<Res id="@TE.LineNoTooLarge" tr="Line no is too large"/>
+		<Res id="@TE.OnLine" tr="Found line number"/>
+		<Res id="@TE.Export2XML" tr="Eksportēt uz XML"/>
+		<Res id="@TE.Export2TXT" tr="Eksportēt uz TXT"/>
+		<Res id="@TE.findReplaceDlg" tr="Find and replace"/>
+	</Translations>
+</DevRes>

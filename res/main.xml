@@ -1,3 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <DevRes>
+	<Images>
+		<Res id="cities" path=":icons/cities.png"/>
+		<Res id="transport" path=":icons/transport.png"/>
+		<Res id="stays" path=":icons/stays.png"/>
+		<Res id="transfers" path=":icons/transfers.png"/>
+		<Res id="trips" path=":icons/trips.png"/>
+		<Res id="map" path=":icons/map.png"/>
+		<Res id="calendar" path=":icons/calendar.png"/>
+		<Res id="guide" path=":icons/guide.png"/>
+		<Res id="new" path=":icons/new.png"/>
+		<Res id="open" path=":icons/open.png"/>
+		<Res id="save" path=":icons/save.png"/>
+		<Res id="pdf" path=":icons/pdf.png"/>
+		<Res id="settings" path=":icons/settings.png"/>
+	</Images>
+	<FileNames>
+		<Res id="europe" path=":data/europe.txt"/>
+		<Res id="places" path=":data/places.csv"/>
+		<Res id="emptyPlan" path=":data/empty.db"/>
+		<Res id="examplePlan" path=":data/example.db"/>
+	</FileNames>
 </DevRes>

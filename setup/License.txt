@@ -1,0 +1,9 @@
+Flight Planner je studentski projekat iz predmeta PZI. Besplatan je i isporučuje se bez garancije. Podatke unosi korisnik, a program ih ne šalje na internet.
+Autor: Vedad Kozica, AE2
+
+Flight Planner is a student project. It is free and provided without warranty. All data is entered by the user and nothing is sent to the internet.
+
+natID, Izudin Džafić (https://github.com/idzafic/natID): CC BY-ND 4.0
+Natural Earth: public domain
+GeoNames.org: CC BY 4.0
+OpenFlights.org: Open Database License

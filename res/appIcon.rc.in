@@ -1,3 +1,0 @@
-#define IDI_APP_ICON 101
-
-IDI_APP_ICON ICON "@CMAKE_CURRENT_SOURCE_DIR@/res/PNG-like/ikonica.ico"

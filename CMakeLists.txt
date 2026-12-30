@@ -1,34 +1,49 @@
 cmake_minimum_required(VERSION 3.18)
 
-set(SOLUTION_NAME FlightPlannerNatIDSol)
-project(${SOLUTION_NAME} VERSION 0.1.0)
+set(SOLUTION_NAME FlightPlannerSol)
 
-# natID SDK is an external dependency and is not included in this repository.
+#BEGIN zajednicki dio kao u natID primjerima
+project(${SOLUTION_NAME} VERSION 1.0.0)
 set(SOURCE_ROOT ${CMAKE_CURRENT_LIST_DIR})
 if (WIN32)
-    set(NATID_SDK_DEFAULT "$ENV{USERPROFILE}/natID.SDK")
+	set(HOME_ROOT $ENV{USERPROFILE})
+	string(REPLACE "\\" "/" HOME_ROOT "${HOME_ROOT}")
 else()
-    set(NATID_SDK_DEFAULT "$ENV{HOME}/natID.SDK")
+	set(HOME_ROOT $ENV{HOME})
 endif()
 
-set(NATID_SDK_ROOT "${NATID_SDK_DEFAULT}" CACHE PATH "Path to the natID SDK")
+# natID SDK nije dio repozitorija. Druga lokacija: -DNATID_SDK_ROOT=C:/putanja/natID.SDK
+set(NATID_SDK_ROOT "${HOME_ROOT}/natID.SDK" CACHE PATH "Folder natID.SDK")
 if (NOT EXISTS "${NATID_SDK_ROOT}/DevEnv/Common.cmake")
-    message(FATAL_ERROR
-        "natID SDK was not found at '${NATID_SDK_ROOT}'. "
-        "Set NATID_SDK_ROOT to the SDK directory when configuring CMake.")
+	message(FATAL_ERROR "natID SDK nije pronadjen u '${NATID_SDK_ROOT}'. Zadaj putanju sa -DNATID_SDK_ROOT=...")
+endif()
+include(${NATID_SDK_ROOT}/DevEnv/Common.cmake)
+#END zajednicki dio
+
+include(${NATID_SDK_ROOT}/DevEnv/natGUI.cmake)
+include(${NATID_SDK_ROOT}/DevEnv/DataProvider.cmake)
+
+if (NOT EXISTS "${NATGUI_LIB_RELEASE}")
+	message(FATAL_ERROR "Nedostaje ${NATGUI_LIB_RELEASE}. Preuzmi bin_* arhivu sa https://github.com/idzafic/natID/releases i raspakuj je u natID.SDK/bin.")
 endif()
 
-include(${NATID_SDK_ROOT}/DevEnv/Common.cmake)
-include(${NATID_SDK_ROOT}/DevEnv/natGUI.cmake)
-
-# Keep generated binaries in this build tree so the build does not depend on the SDK RAM disk.
-set(APP_OUTPUT_ROOT "${CMAKE_CURRENT_BINARY_DIR}/FlightPlannerNatIDSol")
-foreach(CONFIG DEBUG RELEASE)
-    set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_${CONFIG} "${APP_OUTPUT_ROOT}/${CONFIG}")
-    set(CMAKE_LIBRARY_OUTPUT_DIRECTORY_${CONFIG} "${APP_OUTPUT_ROOT}/${CONFIG}")
-    set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY_${CONFIG} "${APP_OUTPUT_ROOT}/${CONFIG}")
-    set(CMAKE_PDB_OUTPUT_DIRECTORY_${CONFIG} "${APP_OUTPUT_ROOT}/${CONFIG}")
-    set(CMAKE_COMPILE_PDB_OUTPUT_DIRECTORY_${CONFIG} "${APP_OUTPUT_ROOT}/${CONFIG}")
+# Izlaz ostaje u build folderu projekta, pa RAM disk nije potreban
+foreach(KIND RUNTIME LIBRARY ARCHIVE PDB COMPILE_PDB)
+	set(CMAKE_${KIND}_OUTPUT_DIRECTORY_DEBUG "${CMAKE_CURRENT_BINARY_DIR}/Debug")
+	set(CMAKE_${KIND}_OUTPUT_DIRECTORY_RELEASE "${CMAKE_CURRENT_BINARY_DIR}/Release")
 endforeach()
 
-include(appFlightPlanner.cmake)
+if (WIN32)
+	add_compile_definitions(NOMINMAX)	# std::min i std::max umjesto makroa iz Windows.h
+endif()
+if (MSVC)
+	add_compile_options(/utf-8)			# izvorni kod je UTF-8 bez BOM-a
+	add_compile_definitions(_CRT_SECURE_NO_WARNINGS)
+endif()
+
+include(flightPlanner.cmake)
+
+option(FLIGHTPLANNER_BUILD_TESTS "Napravi i testove logike i baze" OFF)
+if (FLIGHTPLANNER_BUILD_TESTS)
+	include(tests/coreTests.cmake)
+endif()

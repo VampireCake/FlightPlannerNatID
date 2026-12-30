@@ -30,3 +30,7 @@ CTestTestfile.cmake
 /data/
 /installer-output/
 /installer-output-stage/
+
+/setup-output/
+.vscode/
+/release/

@@ -1,7 +1,6 @@
 #pragma once
-
-#include <gui/Application.h>
 #include "MainWindow.h"
+#include <gui/Application.h>
 
 class Application : public gui::Application
 {
@@ -10,10 +9,9 @@ protected:
     {
         return new MainWindow();
     }
-
 public:
     Application(int argc, const char** argv)
-        : gui::Application(argc, argv)
+    : gui::Application(argc, argv)
     {
     }
 };

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DevRes>
+	<Translations>
+		<Res id="appTitle" tr="Flight Planner"/>
+		<Res id="menuApp" tr="Application"/>
+		<Res id="menuPlan" tr="Plan"/>
+		<Res id="menuView" tr="View"/>
+		<Res id="menuExchange" tr="Export and import"/>
+		<Res id="menuHelp" tr="Help"/>
+		<Res id="settings" tr="Settings"/>
+		<Res id="quit" tr="Quit"/>
+		<Res id="planNew" tr="New plan"/>
+		<Res id="planOpen" tr="Open plan"/>
+		<Res id="planSaveAs" tr="Save plan as"/>
+		<Res id="planExample" tr="Open example"/>
+		<Res id="tbNew" tr="New"/>
+		<Res id="tbOpen" tr="Open"/>
+		<Res id="tbSaveAs" tr="Save as"/>
+		<Res id="tbPDF" tr="PDF"/>
+		<Res id="open" tr="Open"/>
+		<Res id="cities" tr="Cities"/>
+		<Res id="transport" tr="Transport"/>
+		<Res id="stays" tr="Stays"/>
+		<Res id="transfers" tr="Local transfers"/>
+		<Res id="trips" tr="Trips"/>
+		<Res id="map" tr="Map"/>
+		<Res id="calendar" tr="Calendar"/>
+		<Res id="tripPDF" tr="Trip report (PDF)"/>
+		<Res id="mapPDF" tr="Map as PDF"/>
+		<Res id="exportTrips" tr="Export search results (CSV)"/>
+		<Res id="exportTransports" tr="Export transport (CSV)"/>
+		<Res id="planMine" tr="Open my plan"/>
+		<Res id="copyPlan" tr="Copy plan code"/>
+		<Res id="copyTrip" tr="Copy selected trip code"/>
+		<Res id="pasteCode" tr="Import from code"/>
+		<Res id="pasteCodeSave" tr="Save the received plan as"/>
+		<Res id="codeCopied" tr="Code copied"/>
+		<Res id="codeCopiedInfo" tr="Paste it into a message. The recipient copies that message and picks Import from code in the Export and import menu.
+Characters:"/>
+		<Res id="codeHint" tr="Paste the received message or the code itself (Ctrl+V):"/>
+		<Res id="errCode" tr="The code is invalid or incomplete. It starts with PLAN1-."/>
+		<Res id="importTransports" tr="Import transport (CSV)"/>
+		<Res id="guide" tr="Guide"/>
+		<Res id="helpTitle" tr="How to use Flight Planner"/>
+		<Res id="helpInfo" tr="Click a card to open that screen."/>
+		<Res id="helpBasic" tr="Basic steps"/>
+		<Res id="helpOptional" tr="Optional"/>
+		<Res id="helpView" tr="Viewing and sharing"/>
+		<Res id="helpCities" tr="Pick a city from the catalogue, enter an approximate price per night and click Add. The Status column shows what the city still needs."/>
+		<Res id="helpTransport" tr="Enter the price and date of the outbound and return trip. From and To fill in by themselves; change them only for another airport or station."/>
+		<Res id="helpTrips" tr="The app pairs every outbound with every return and sorts the trips by price or length. Click a row to see the costs. You can mark a trip as a favourite or save it as a PDF."/>
+		<Res id="helpStays" tr="Optionally add specific hotels or hostels. When present, the cheapest one replaces the approximate price per night."/>
+		<Res id="helpTransfers" tr="Optionally add the way from the airport to the stay, e.g. bus 559, with price, travel and waiting time. Choose what matters more: price, waiting or number of vehicles."/>
+		<Res id="helpMap" tr="Shows the selected trip. The mouse wheel zooms, dragging moves the map, and the animation plays the trip step by step."/>
+		<Res id="helpCalendar" tr="Shows the days with transport and the length of the selected trip. Click a day to see what departs then."/>
+		<Res id="shareTitle" tr="Share a plan"/>
+		<Res id="helpShare" tr="In the Export and import menu choose Copy plan code and send it in a message. The recipient chooses Import from code and it opens as a separate plan."/>
+		<Res id="aboutLine" tr="Flight Planner 1.0  ·  Project for the course PZI  ·  Author: Vedad Kozica, AE2"/>
+		<Res id="about" tr="About"/>
+		<Res id="language" tr="Language"/>
+		<Res id="homeCity" tr="Home city"/>
+		<Res id="homeCityTT" tr="Suggested as the starting point when entering transport"/>
+		<Res id="toolbarLabels" tr="Show toolbar labels"/>
+		<Res id="restartTitle" tr="Language changed"/>
+		<Res id="restartInfo" tr="The new language appears after a restart. Restart now?"/>
+		<Res id="restartYes" tr="Restart"/>
+		<Res id="restartNo" tr="Later"/>
+		<Res id="btnAdd" tr="Add"/>
+		<Res id="btnAddTT" tr="Adds a new record with the data in the form"/>
+		<Res id="newRow" tr="+ New entry"/>
+		<Res id="btnUpdate" tr="Save change"/>
+		<Res id="btnUpdateTT" tr="Changes the record selected in the table"/>
+		<Res id="btnDelete" tr="Delete"/>
+		<Res id="btnDeleteTT" tr="Deletes the record selected in the table"/>
+		<Res id="btnClear" tr="Clear form"/>
+		<Res id="btnClearTT" tr="Empties the fields for a new entry"/>
+		<Res id="statusAdded" tr="Record added."/>
+		<Res id="statusUpdated" tr="Change saved."/>
+		<Res id="statusDeleted" tr="Record deleted."/>
+		<Res id="deleteTitle" tr="Delete record?"/>
+		<Res id="deleteInfo" tr="This cannot be undone."/>
+		<Res id="deleteCityInfo" tr="All transport, stays and local transfers for this city are deleted too. This cannot be undone."/>
+		<Res id="deleteStayInfo" tr="Local transfers linked to this stay are deleted too. This cannot be undone."/>
+		<Res id="errDatabase" tr="The change was not written to the database."/>
+		<Res id="errName" tr="Enter a name."/>
+		<Res id="errCityExists" tr="That city is already in the plan."/>
+		<Res id="errNoCity" tr="First add a city on the Cities screen."/>
+		<Res id="errPlaces" tr="Enter the origin and the destination."/>
+		<Res id="errDate" tr="Enter a valid date."/>
+		<Res id="errPrice" tr="The ticket price must be greater than zero."/>
+		<Res id="errMinutes" tr="Enter the travel time in minutes."/>
+		<Res id="errNights" tr="The minimum number of nights is greater than the maximum."/>
+		<Res id="errDateRange" tr="The latest return must be after the earliest departure."/>
+		<Res id="errOpenTitle" tr="The plan was not opened"/>
+		<Res id="errOpenInfo" tr="The file is not a plan of this application or cannot be read."/>
+		<Res id="typePlan" tr="Travel plan"/>
+		<Res id="typeCSV" tr="CSV table"/>
+		<Res id="typePDF" tr="PDF document"/>
+		<Res id="errSaveFile" tr="The file was not saved"/>
+		<Res id="fileSaved" tr="File saved"/>
+		<Res id="importedRows" tr="Transport options added:"/>
+		<Res id="importBadLines" tr="Skipped invalid lines:"/>
+		<Res id="step1" tr="Step 1 of 3: pick a city from the catalogue, enter the price per night and click Add."/>
+		<Res id="step2" tr="Step 2 of 3: under Transport, add an outbound and a return option for your city."/>
+		<Res id="step3" tr="Step 3 of 3: compare the suggestions under Trips. Add more cities or options for more choice."/>
+		<Res id="openCities" tr="Open Cities"/>
+		<Res id="openTransport" tr="Open Transport"/>
+		<Res id="openTrips" tr="Open Trips"/>
+		<Res id="guideTitle" tr="Your first suggestion in 3 steps"/>
+		<Res id="guideStep1" tr="Add a city"/>
+		<Res id="guideInfo1" tr="Cities: pick from the catalogue, enter a price per night"/>
+		<Res id="guideStep2" tr="Add an outbound and a return option"/>
+		<Res id="guideInfo2" tr="Transport: both are entered at once"/>
+		<Res id="guideStep3" tr="Compare the trips"/>
+		<Res id="guideInfo3" tr="Suggestions appear here, cheapest first"/>
+		<Res id="cityStatus" tr="Status"/>
+		<Res id="placeFrom" tr="From (airport, station)"/>
+		<Res id="placeTo" tr="To (airport, station)"/>
+		<Res id="routePlaceTT" tr="Exact departure or arrival place. Usually the city itself, but it can be another airport, e.g. Bergamo for Milan."/>
+		<Res id="cityStatusTT" tr="Shows what the city still needs. A combination is one outbound option paired with one return option."/>
+		<Res id="cityReady" tr="Ready, combinations:"/>
+		<Res id="cityNoPrice" tr="no price per night"/>
+		<Res id="cityNoTransport" tr="Transport missing"/>
+		<Res id="cityNoOutbound" tr="Outbound option missing"/>
+		<Res id="cityNoReturn" tr="Return option missing"/>
+		<Res id="cityWrongDates" tr="Every return is before departure"/>
+		<Res id="showPosition" tr="Show coordinates (for a city that is not in the catalogue)"/>
+		<Res id="statusNoPosition" tr="City added, but it is not in the catalogue, so without coordinates it is not drawn on the map."/>
+		<Res id="statusAddedBoth" tr="Outbound and return options added."/>
+		<Res id="withReturn" tr="Also add the return on the same route"/>
+		<Res id="returnDate" tr="Return date"/>
+		<Res id="returnTicket" tr="Return ticket (EUR)"/>
+		<Res id="returnExtra" tr="Extra on return (EUR)"/>
+		<Res id="errReturnDate" tr="The return cannot be before the departure."/>
+		<Res id="errDuplicate" tr="The same option already exists. For another return, choose the direction Return."/>
+		<Res id="city" tr="City"/>
+		<Res id="country" tr="Country"/>
+		<Res id="note" tr="Note"/>
+		<Res id="nightPrice" tr="Price per night"/>
+		<Res id="nightPriceEUR" tr="Price per night (EUR)"/>
+		<Res id="nightPriceTT" tr="Approximate price. Used until you enter a specific stay for the city."/>
+		<Res id="fromCatalog" tr="From catalogue"/>
+		<Res id="chooseCity" tr="Choose a city..."/>
+		<Res id="latitude" tr="Latitude"/>
+		<Res id="longitude" tr="Longitude"/>
+		<Res id="showAllCities" tr="Show all cities"/>
+		<Res id="direction" tr="Direction"/>
+		<Res id="outbound" tr="Outbound"/>
+		<Res id="return" tr="Return"/>
+		<Res id="kind" tr="Type"/>
+		<Res id="plane" tr="Plane"/>
+		<Res id="bus" tr="Bus"/>
+		<Res id="train" tr="Train"/>
+		<Res id="ship" tr="Ship"/>
+		<Res id="metro" tr="Metro"/>
+		<Res id="tram" tr="Tram"/>
+		<Res id="taxi" tr="Taxi"/>
+		<Res id="walk" tr="Walk"/>
+		<Res id="other" tr="Other"/>
+		<Res id="colFrom" tr="From"/>
+		<Res id="colTo" tr="To"/>
+		<Res id="date" tr="Date"/>
+		<Res id="dateFormat" tr="Date (dd.mm.yyyy)"/>
+		<Res id="dates" tr="Dates"/>
+		<Res id="ticket" tr="Ticket"/>
+		<Res id="ticketEUR" tr="Ticket price (EUR)"/>
+		<Res id="extra" tr="Extra"/>
+		<Res id="extraEUR" tr="Extra costs (EUR)"/>
+		<Res id="extraTT" tr="Luggage, seat choice, booking fee"/>
+		<Res id="total" tr="Total"/>
+		<Res id="stay" tr="Stay"/>
+		<Res id="stayName" tr="Name of stay"/>
+		<Res id="staysInfo" tr="Advanced: several alternatives for the same city. When present, they replace the approximate price per night."/>
+		<Res id="stayEstimate" tr="Stay (approximate price)"/>
+		<Res id="stayUnknown" tr="No stay entered"/>
+		<Res id="stayUnknownInfo" tr="The total does not include lodging"/>
+		<Res id="anyStay" tr="Any stay"/>
+		<Res id="station" tr="Station"/>
+		<Res id="anyStation" tr="Any station"/>
+		<Res id="stationTT" tr="Airport or station as entered under Transport. Leave empty for any."/>
+		<Res id="line" tr="Line"/>
+		<Res id="lineTT" tr="E.g. 559 or 559 + U7. Each + adds one more vehicle."/>
+		<Res id="useFor" tr="Valid for"/>
+		<Res id="useBoth" tr="Both ways"/>
+		<Res id="useArrival" tr="Arrival"/>
+		<Res id="useDeparture" tr="Departure"/>
+		<Res id="price" tr="Price"/>
+		<Res id="priceEUR" tr="Price (EUR)"/>
+		<Res id="travel" tr="Travel"/>
+		<Res id="travelMin" tr="Travel (min)"/>
+		<Res id="waiting" tr="Waiting"/>
+		<Res id="waitInline" tr="waiting"/>
+		<Res id="waitMin" tr="Total waiting (min)"/>
+		<Res id="colWaiting" tr="Waiting (min)"/>
+		<Res id="colVehicles" tr="Number of vehicles"/>
+		<Res id="sortFirst" tr="Sort first by"/>
+		<Res id="sortSecond" tr="then by"/>
+		<Res id="allCities" tr="All cities"/>
+		<Res id="earliest" tr="Earliest departure"/>
+		<Res id="latest" tr="Latest return"/>
+		<Res id="minNights" tr="Minimum nights"/>
+		<Res id="maxNights" tr="Maximum nights"/>
+		<Res id="maxCost" tr="Budget (EUR)"/>
+		<Res id="maxCostTT" tr="Highest total cost. 0 means no limit."/>
+		<Res id="sortBy" tr="Order by"/>
+		<Res id="transferBy" tr="Choose local transfer by"/>
+		<Res id="useDates" tr="Limit dates"/>
+		<Res id="allStays" tr="All stays"/>
+		<Res id="useTransfers" tr="Include local transfers"/>
+		<Res id="onlyFavorites" tr="Favourites only"/>
+		<Res id="btnSearch" tr="Search"/>
+		<Res id="btnSearchTT" tr="Applies the filters to all combinations"/>
+		<Res id="btnFavorite" tr="Add to favourites"/>
+		<Res id="btnUnfavorite" tr="Remove favourite"/>
+		<Res id="btnFavoriteTT" tr="Favourite trips are kept in the plan"/>
+		<Res id="btnMap" tr="Show on map"/>
+		<Res id="btnMapTT" tr="Shows the route of the selected trip"/>
+		<Res id="btnPDF" tr="PDF report"/>
+		<Res id="btnPDFTT" tr="Saves the card of the selected trip as PDF"/>
+		<Res id="sortCost" tr="Lowest price"/>
+		<Res id="sortLongest" tr="Longest stay"/>
+		<Res id="sortShortest" tr="Shortest stay"/>
+		<Res id="sortWaiting" tr="Least waiting"/>
+		<Res id="sortVehicles" tr="Fewest vehicles"/>
+		<Res id="nights" tr="Nights"/>
+		<Res id="foundTrips" tr="Suggestions found:"/>
+		<Res id="noTrips" tr="No trips match these filters. Check the dates, the number of nights and that the city has both an outbound and a return option."/>
+		<Res id="noFavorites" tr="No favourite trips match these filters."/>
+		<Res id="tripCard" tr="Trip card"/>
+		<Res id="noTripSelected" tr="Select a trip suggestion in the table."/>
+		<Res id="costBreakdown" tr="Cost breakdown"/>
+		<Res id="costTickets" tr="Tickets"/>
+		<Res id="costExtras" tr="Extra costs"/>
+		<Res id="costLodging" tr="Lodging"/>
+		<Res id="costTransfers" tr="Local transfers"/>
+		<Res id="colOutbound" tr="Outbound date"/>
+		<Res id="colReturn" tr="Return date"/>
+		<Res id="mapTrips" tr="Trip suggestions"/>
+		<Res id="mapMissing" tr="Not in the catalogue:"/>
+		<Res id="mapAll" tr="All of Europe"/>
+		<Res id="mapTrip" tr="Selected trip"/>
+		<Res id="mapAnimate" tr="Play animation"/>
+		<Res id="mapAnimateTT" tr="Shows the trip step by step"/>
+		<Res id="zoomIn" tr="Zoom in"/>
+		<Res id="zoomOut" tr="Zoom out"/>
+		<Res id="previousMonth" tr="Previous month"/>
+		<Res id="nextMonth" tr="Next month"/>
+		<Res id="today" tr="Today"/>
+		<Res id="selectedTrip" tr="Selected trip"/>
+		<Res id="noTransports" tr="no transport entered"/>
+		<Res id="month1" tr="January"/>
+		<Res id="month2" tr="February"/>
+		<Res id="month3" tr="March"/>
+		<Res id="month4" tr="April"/>
+		<Res id="month5" tr="May"/>
+		<Res id="month6" tr="June"/>
+		<Res id="month7" tr="July"/>
+		<Res id="month8" tr="August"/>
+		<Res id="month9" tr="September"/>
+		<Res id="month10" tr="October"/>
+		<Res id="month11" tr="November"/>
+		<Res id="month12" tr="December"/>
+		<Res id="weekday1" tr="Mon"/>
+		<Res id="weekday2" tr="Tue"/>
+		<Res id="weekday3" tr="Wed"/>
+		<Res id="weekday4" tr="Thu"/>
+		<Res id="weekday5" tr="Fri"/>
+		<Res id="weekday6" tr="Sat"/>
+		<Res id="weekday7" tr="Sun"/>
+	</Translations>
+</DevRes>

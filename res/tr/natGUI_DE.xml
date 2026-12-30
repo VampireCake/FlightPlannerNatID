@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DevRes>
+    <Translations>
+		<Res id="@PI_DispName" tr="Name:"/>
+		<Res id="@PI_Maintainer" tr="Autor:"/>
+		<Res id="@PI_HomePage" tr="Webseite:"/>
+		<Res id="@PI_Email" tr="E-Mail:"/>
+		<Res id="@PI_Version" tr="Version:"/>
+        <Res id="@GUI.fdFileType" tr="Dateityp:"/>
+        <Res id="Ok" tr="Ok"/>
+        <Res id="Cancel" tr="Abbrechen"/>
+        <Res id="@msgInfo" tr="Information"/>
+        <Res id="@msgWarning" tr="Warnung"/>
+        <Res id="@msgError" tr="Fehler"/>
+        <Res id="@AppMenu" tr="Anwendungsmenü"/>
+        <Res id="@CTX.CloseAllOnLeft" tr="Alle links schließen"/>
+        <Res id="@CTX.CloseAllOnRigh" tr="Alle rechts schließen"/>
+        <Res id="@CTX.CloseAllButThi" tr="Alle außer diesem schließen"/>
+        <Res id="@CTX.CloseAll" tr="Alle schließen"/>
+        <Res id="@CTX.TEExport2XML" tr="Inhalt nach XML exportieren"/>
+        <Res id="@CTX.TEExport2TXT" tr="Inhalt nach TXT exportieren"/>
+        <Res id="@CTX.TECopy" tr="Die ausgewählte Zeile kopieren"/>
+        <Res id="@TE.find:" tr="Suchen:"/>
+        <Res id="@TE.replace:" tr="Ersetzen:"/>
+        <Res id="@TE.GoToLine:" tr="Gehe zu Zeile:"/>
+        <Res id="@TE.Info:" tr="Info:"/>
+        <Res id="@TE.LEfindTT" tr="Zu suchender Inhalt"/>
+        <Res id="@TE.BtnfindTT" tr="Nächsten suchen"/>
+        <Res id="@TE.replaceTT" tr="Inhalt für die Ersetzung"/>
+        <Res id="@TE.findAllTT" tr="Suche von Anfang an nach Erreichen der letzten Position"/>
+        <Res id="@TE.ReplaceTT" tr="Nächsten ersetzen"/>
+        <Res id="@TE.ReplaceAllTT" tr="Alle ersetzen (vom Anfang bis zum Ende des Dokuments)"/>
+        <Res id="@TE.GoToLineTT" tr="Gehe zur angegebenen Zeile im Editor"/>
+        <Res id="@TE.found" tr="Gefunden:"/>
+        <Res id="@TE.NotFound" tr="Nichts gefunden"/>
+        <Res id="@TE.replaced" tr="Ersetzt"/>
+        <Res id="@TE.NotReplaced" tr="Nichts ersetzt"/>
+        <Res id="@TE.replacedAll:" tr="Alle ersetzen:"/>
+        <Res id="@TE.LineNoTooLarge" tr="Zeilennummer ist zu groß"/>
+        <Res id="@TE.OnLine" tr="Zeilennummer gefunden"/>
+        <Res id="@TE.Export2XML" tr="Inhalt nach XML exportieren"/>
+        <Res id="@TE.Export2TXT" tr="Inhalt nach TXT exportieren"/>
+        <Res id="@TE.findReplaceDlg" tr="Suchen und ersetzen"/>
+    </Translations>
+</DevRes>

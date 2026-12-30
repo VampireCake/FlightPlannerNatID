@@ -1,0 +1,18 @@
+# Tekstovi instalacije: prozor|kontrola|BA|EN|DE|FR|SE|LV
+# styleSetup.ps1 ih upisuje u gotov MSI umjesto engleskih tekstova koje pravi SetupCollector.
+WelcomeDlg|Subtitle|Poredi povratna putovanja po ukupnoj cijeni.|Compares return trips by total cost.|Vergleicht Hin- und Rückreisen nach dem Gesamtpreis.|Compare les voyages aller-retour selon le prix total.|Jämför tur- och returresor efter totalpris.|Salīdzina turp un atpakaļ ceļojumus pēc kopējās cenas.
+WelcomeDlg|FolderLabel|Folder za instalaciju|Installation folder|Installationsordner|Dossier d'installation|Installationsmapp|Instalācijas mape
+WelcomeDlg|ShortcutCheck|Napravi prečicu na desktopu|Create a desktop shortcut|Verknüpfung auf dem Desktop erstellen|Créer un raccourci sur le bureau|Skapa en genväg på skrivbordet|Izveidot saīsni uz darbvirsmas
+WelcomeDlg|LicenseLabel|O programu i uslovi korištenja|About the program and terms of use|Über das Programm und Nutzungsbedingungen|À propos et conditions d'utilisation|Om programmet och användarvillkor|Par programmu un lietošanas noteikumi
+WelcomeDlg|LicenseAccept|Prihvatam uslove korištenja|I accept the terms of use|Ich akzeptiere die Nutzungsbedingungen|J'accepte les conditions d'utilisation|Jag godkänner användarvillkoren|Piekrītu lietošanas noteikumiem
+WelcomeDlg|Next|Instaliraj|Install|Installieren|Installer|Installera|Instalēt
+WelcomeDlg|Cancel|Odustani|Cancel|Abbrechen|Annuler|Avbryt|Atcelt
+ProgressDlg|Heading|Instalacija je u toku|Installing|Installation läuft|Installation en cours|Installerar|Notiek instalēšana
+ProgressDlg|StatusText|Sačekaj da se kopiraju sve datoteke.|Please wait while the files are copied.|Bitte warten, die Dateien werden kopiert.|Veuillez patienter pendant la copie des fichiers.|Vänta medan filerna kopieras.|Uzgaidiet, kamēr tiek kopēti faili.
+ProgressDlg|Cancel|Odustani|Cancel|Abbrechen|Annuler|Avbryt|Atcelt
+SuccessDialog|Heading|Instalacija je gotova|Installation complete|Installation abgeschlossen|Installation terminée|Installationen är klar|Instalēšana pabeigta
+SuccessDialog|Message|Pokreni [ProductName] iz Start menija.|Start [ProductName] from the Start menu.|Starte [ProductName] über das Startmenü.|Lancez [ProductName] depuis le menu Démarrer.|Starta [ProductName] från Start-menyn.|Palaidiet [ProductName] no izvēlnes Sākt.
+SuccessDialog|OK|Završi|Finish|Fertig stellen|Terminer|Slutför|Pabeigt
+AlreadyInstalledDlg|Heading|Program je već instaliran|Already installed|Bereits installiert|Déjà installé|Redan installerat|Jau instalēts
+AlreadyInstalledDlg|Message|Ova verzija je već na računaru. Pokreni [ProductName] iz Start menija.|This version is already on the computer. Start [ProductName] from the Start menu.|Diese Version ist bereits auf dem Computer. Starte [ProductName] über das Startmenü.|Cette version est déjà sur l'ordinateur. Lancez [ProductName] depuis le menu Démarrer.|Den här versionen finns redan på datorn. Starta [ProductName] från Start-menyn.|Šī versija jau ir datorā. Palaidiet [ProductName] no izvēlnes Sākt.
+AlreadyInstalledDlg|OK|Zatvori|Close|Schließen|Fermer|Stäng|Aizvērt

@@ -1,0 +1,29 @@
+<?xml version='1.0'?>
+<Regionals id="sv-SE">
+	<Numeric decSeparator="," thSeparator="."/>
+	<Date separator="." winShort="dd.mm.YYYY" winLong="dddd d. mmm YYYY" shortDM="dd.mm" shortY2="dd.mm.YY" shortY4="dd.mm.YYYY"/>
+	<Time separator=":" winShort="hh:mm:ss" winLong="hh:mm:ss.u" shortHMM="h:mm" shortHMMSS="h:mm::ss" shortHMMSSu="h::mm::ss.u"/>
+	<Days>
+		<Day name="söndag" shortName="sön"/>
+		<Day name="måndag" shortName="mån"/>
+		<Day name="tisdag" shortName="tis"/>
+		<Day name="onsdag" shortName="ons"/>
+		<Day name="torsdag" shortName="tor"/>
+		<Day name="fredag" shortName="fre"/>
+		<Day name="lördag" shortName="lör"/>
+	</Days>
+	<Months>
+		<Month name="januari" shortName="jan"/>
+		<Month name="februari" shortName="feb"/>
+		<Month name="mars" shortName="mar"/>
+		<Month name="april" shortName="apr"/>
+		<Month name="maj" shortName="maj"/>
+		<Month name="juni" shortName="jun"/>
+		<Month name="juli" shortName="jul"/>
+		<Month name="augusti" shortName="aug"/>
+		<Month name="september" shortName="sep"/>
+		<Month name="oktober" shortName="okt"/>
+		<Month name="november" shortName="nov"/>
+		<Month name="december" shortName="dec"/>
+	</Months>
+</Regionals>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DevRes>
+	<Translations>
+		<Res id="appTitle" tr="Flight Planner"/>
+		<Res id="menuApp" tr="Program"/>
+		<Res id="menuPlan" tr="Plan"/>
+		<Res id="menuView" tr="Visa"/>
+		<Res id="menuExchange" tr="Export och import"/>
+		<Res id="menuHelp" tr="Hjälp"/>
+		<Res id="settings" tr="Inställningar"/>
+		<Res id="quit" tr="Avsluta"/>
+		<Res id="planNew" tr="Ny plan"/>
+		<Res id="planOpen" tr="Öppna plan"/>
+		<Res id="planSaveAs" tr="Spara plan som"/>
+		<Res id="planExample" tr="Öppna exempel"/>
+		<Res id="tbNew" tr="Ny"/>
+		<Res id="tbOpen" tr="Öppna"/>
+		<Res id="tbSaveAs" tr="Spara som"/>
+		<Res id="tbPDF" tr="PDF"/>
+		<Res id="open" tr="Öppna"/>
+		<Res id="cities" tr="Städer"/>
+		<Res id="transport" tr="Transport"/>
+		<Res id="stays" tr="Boenden"/>
+		<Res id="transfers" tr="Lokala transfer"/>
+		<Res id="trips" tr="Resor"/>
+		<Res id="map" tr="Karta"/>
+		<Res id="calendar" tr="Kalender"/>
+		<Res id="tripPDF" tr="Reserapport (PDF)"/>
+		<Res id="mapPDF" tr="Karta som PDF"/>
+		<Res id="exportTrips" tr="Exportera sökresultat (CSV)"/>
+		<Res id="exportTransports" tr="Exportera transport (CSV)"/>
+		<Res id="planMine" tr="Öppna min plan"/>
+		<Res id="copyPlan" tr="Kopiera plankod"/>
+		<Res id="copyTrip" tr="Kopiera kod för vald resa"/>
+		<Res id="pasteCode" tr="Importera från kod"/>
+		<Res id="pasteCodeSave" tr="Spara mottagen plan som"/>
+		<Res id="codeCopied" tr="Koden är kopierad"/>
+		<Res id="codeCopiedInfo" tr="Klistra in den i ett meddelande. Mottagaren kopierar det och väljer Importera från kod i menyn Export och import.
+Tecken:"/>
+		<Res id="codeHint" tr="Klistra in meddelandet eller bara koden (Ctrl+V):"/>
+		<Res id="errCode" tr="Koden är ogiltig eller ofullständig. Den börjar med PLAN1-."/>
+		<Res id="importTransports" tr="Importera transport (CSV)"/>
+		<Res id="guide" tr="Guide"/>
+		<Res id="helpTitle" tr="Så används Flight Planner"/>
+		<Res id="helpInfo" tr="Klicka på ett kort för att öppna skärmen."/>
+		<Res id="helpBasic" tr="Grundsteg"/>
+		<Res id="helpOptional" tr="Valfritt"/>
+		<Res id="helpView" tr="Visa och dela"/>
+		<Res id="helpCities" tr="Välj en stad ur katalogen, ange ett ungefärligt pris per natt och klicka på Lägg till. Kolumnen Status visar vad som saknas."/>
+		<Res id="helpTransport" tr="Ange pris och datum för ut- och hemresa. Från och Till fylls i automatiskt; ändra bara för en annan flygplats eller station."/>
+		<Res id="helpTrips" tr="Appen parar ihop varje utresa med varje hemresa och sorterar efter pris eller längd. Klicka på en rad för kostnaderna. En resa kan markeras som favorit eller sparas som PDF."/>
+		<Res id="helpStays" tr="Lägg till specifika hotell eller vandrarhem om du vill. Det billigaste ersätter då det ungefärliga priset."/>
+		<Res id="helpTransfers" tr="Lägg till resan från flygplatsen till boendet om du vill, t.ex. buss 559, med pris, restid och väntetid. Välj vad som är viktigast: pris, väntan eller antal fordon."/>
+		<Res id="helpMap" tr="Visar vald resa. Mushjulet zoomar, dra flyttar kartan och animationen spelar upp resan steg för steg."/>
+		<Res id="helpCalendar" tr="Visar dagar med transport och hur länge vald resa varar. Klicka på en dag för att se avgångarna."/>
+		<Res id="shareTitle" tr="Dela en plan"/>
+		<Res id="helpShare" tr="Välj Kopiera plankod i menyn Export och import och skicka den. Mottagaren väljer Importera från kod och får en egen plan."/>
+		<Res id="aboutLine" tr="Flight Planner 1.0  ·  Projekt i kursen PZI  ·  Författare: Vedad Kozica, AE2"/>
+		<Res id="about" tr="Om programmet"/>
+		<Res id="language" tr="Språk"/>
+		<Res id="homeCity" tr="Hemort"/>
+		<Res id="homeCityTT" tr="Föreslås som startort när transport anges"/>
+		<Res id="toolbarLabels" tr="Visa text i verktygsfältet"/>
+		<Res id="restartTitle" tr="Språket har ändrats"/>
+		<Res id="restartInfo" tr="Det nya språket visas efter omstart. Starta om nu?"/>
+		<Res id="restartYes" tr="Starta om"/>
+		<Res id="restartNo" tr="Senare"/>
+		<Res id="btnAdd" tr="Lägg till"/>
+		<Res id="btnAddTT" tr="Lägger till en ny post med uppgifterna i formuläret"/>
+		<Res id="newRow" tr="+ Ny post"/>
+		<Res id="btnUpdate" tr="Spara ändring"/>
+		<Res id="btnUpdateTT" tr="Ändrar posten som är vald i tabellen"/>
+		<Res id="btnDelete" tr="Ta bort"/>
+		<Res id="btnDeleteTT" tr="Tar bort posten som är vald i tabellen"/>
+		<Res id="btnClear" tr="Rensa formuläret"/>
+		<Res id="btnClearTT" tr="Tömmer fälten för en ny post"/>
+		<Res id="statusAdded" tr="Posten har lagts till."/>
+		<Res id="statusUpdated" tr="Ändringen har sparats."/>
+		<Res id="statusDeleted" tr="Posten har tagits bort."/>
+		<Res id="deleteTitle" tr="Ta bort posten?"/>
+		<Res id="deleteInfo" tr="Detta kan inte ångras."/>
+		<Res id="deleteCityInfo" tr="All transport, alla boenden och lokala transfer för staden tas också bort. Detta kan inte ångras."/>
+		<Res id="deleteStayInfo" tr="Lokala transfer som hör till boendet tas också bort. Detta kan inte ångras."/>
+		<Res id="errDatabase" tr="Ändringen skrevs inte till databasen."/>
+		<Res id="errName" tr="Ange ett namn."/>
+		<Res id="errCityExists" tr="Staden finns redan i planen."/>
+		<Res id="errNoCity" tr="Lägg först till en stad under Städer."/>
+		<Res id="errPlaces" tr="Ange startplats och mål."/>
+		<Res id="errDate" tr="Ange ett giltigt datum."/>
+		<Res id="errPrice" tr="Biljettpriset måste vara större än noll."/>
+		<Res id="errMinutes" tr="Ange restiden i minuter."/>
+		<Res id="errNights" tr="Minsta antal nätter är större än högsta."/>
+		<Res id="errDateRange" tr="Senaste hemresa måste vara efter tidigaste utresa."/>
+		<Res id="errOpenTitle" tr="Planen öppnades inte"/>
+		<Res id="errOpenInfo" tr="Filen är inte en plan för programmet eller kan inte läsas."/>
+		<Res id="typePlan" tr="Reseplan"/>
+		<Res id="typeCSV" tr="CSV-tabell"/>
+		<Res id="typePDF" tr="PDF-dokument"/>
+		<Res id="errSaveFile" tr="Filen sparades inte"/>
+		<Res id="fileSaved" tr="Filen har sparats"/>
+		<Res id="importedRows" tr="Tillagda transportalternativ:"/>
+		<Res id="importBadLines" tr="Överhoppade ogiltiga rader:"/>
+		<Res id="step1" tr="Steg 1 av 3: välj en stad i katalogen, ange pris per natt och klicka på Lägg till."/>
+		<Res id="step2" tr="Steg 2 av 3: lägg till en ut- och en hemresa under Transport."/>
+		<Res id="step3" tr="Steg 3 av 3: jämför förslagen under Resor. Fler städer eller alternativ ger mer att välja på."/>
+		<Res id="openCities" tr="Öppna Städer"/>
+		<Res id="openTransport" tr="Öppna Transport"/>
+		<Res id="openTrips" tr="Öppna Resor"/>
+		<Res id="guideTitle" tr="Första förslaget i 3 steg"/>
+		<Res id="guideStep1" tr="Lägg till en stad"/>
+		<Res id="guideInfo1" tr="Städer: välj i katalogen och ange pris per natt"/>
+		<Res id="guideStep2" tr="Lägg till ut- och hemresa"/>
+		<Res id="guideInfo2" tr="Transport: båda anges samtidigt"/>
+		<Res id="guideStep3" tr="Jämför resorna"/>
+		<Res id="guideInfo3" tr="Förslagen visas här, billigast först"/>
+		<Res id="cityStatus" tr="Status"/>
+		<Res id="placeFrom" tr="Från (flygplats, station)"/>
+		<Res id="placeTo" tr="Till (flygplats, station)"/>
+		<Res id="routePlaceTT" tr="Exakt avrese- eller ankomstplats. Oftast staden själv, ibland en annan flygplats, t.ex. Bergamo för Milano."/>
+		<Res id="cityStatusTT" tr="Visar vad som saknas. En kombination är en utresa med en hemresa."/>
+		<Res id="cityReady" tr="Klart, kombinationer:"/>
+		<Res id="cityNoPrice" tr="utan pris per natt"/>
+		<Res id="cityNoTransport" tr="Transport saknas"/>
+		<Res id="cityNoOutbound" tr="Utresa saknas"/>
+		<Res id="cityNoReturn" tr="Hemresa saknas"/>
+		<Res id="cityWrongDates" tr="Alla hemresor är före utresan"/>
+		<Res id="showPosition" tr="Visa koordinater (för städer utanför katalogen)"/>
+		<Res id="statusNoPosition" tr="Staden har lagts till men finns inte i katalogen och ritas inte på kartan utan koordinater."/>
+		<Res id="statusAddedBoth" tr="Ut- och hemresa har lagts till."/>
+		<Res id="withReturn" tr="Lägg även till hemresan samma väg"/>
+		<Res id="returnDate" tr="Datum för hemresa"/>
+		<Res id="returnTicket" tr="Hemresebiljett (EUR)"/>
+		<Res id="returnExtra" tr="Extra på hemresan (EUR)"/>
+		<Res id="errReturnDate" tr="Hemresan kan inte vara före utresan."/>
+		<Res id="errDuplicate" tr="Samma alternativ finns redan. Välj riktningen Hemresa för ännu en hemresa."/>
+		<Res id="city" tr="Stad"/>
+		<Res id="country" tr="Land"/>
+		<Res id="note" tr="Anteckning"/>
+		<Res id="nightPrice" tr="Pris per natt"/>
+		<Res id="nightPriceEUR" tr="Pris per natt (EUR)"/>
+		<Res id="nightPriceTT" tr="Ungefärligt pris. Används tills ett boende har angetts för staden."/>
+		<Res id="fromCatalog" tr="Från katalogen"/>
+		<Res id="chooseCity" tr="Välj stad..."/>
+		<Res id="latitude" tr="Latitud"/>
+		<Res id="longitude" tr="Longitud"/>
+		<Res id="showAllCities" tr="Visa alla städer"/>
+		<Res id="direction" tr="Riktning"/>
+		<Res id="outbound" tr="Utresa"/>
+		<Res id="return" tr="Hemresa"/>
+		<Res id="kind" tr="Typ"/>
+		<Res id="plane" tr="Flyg"/>
+		<Res id="bus" tr="Buss"/>
+		<Res id="train" tr="Tåg"/>
+		<Res id="ship" tr="Båt"/>
+		<Res id="metro" tr="Tunnelbana"/>
+		<Res id="tram" tr="Spårvagn"/>
+		<Res id="taxi" tr="Taxi"/>
+		<Res id="walk" tr="Till fots"/>
+		<Res id="other" tr="Annat"/>
+		<Res id="colFrom" tr="Från"/>
+		<Res id="colTo" tr="Till"/>
+		<Res id="date" tr="Datum"/>
+		<Res id="dateFormat" tr="Datum (dd.mm.åååå)"/>
+		<Res id="dates" tr="Datum"/>
+		<Res id="ticket" tr="Biljett"/>
+		<Res id="ticketEUR" tr="Biljettpris (EUR)"/>
+		<Res id="extra" tr="Tillägg"/>
+		<Res id="extraEUR" tr="Extra kostnader (EUR)"/>
+		<Res id="extraTT" tr="Bagage, platsval, bokningsavgift"/>
+		<Res id="total" tr="Totalt"/>
+		<Res id="stay" tr="Boende"/>
+		<Res id="stayName" tr="Boendets namn"/>
+		<Res id="staysInfo" tr="Avancerat: flera alternativ för samma stad. De ersätter det ungefärliga priset per natt."/>
+		<Res id="stayEstimate" tr="Boende (ungefärligt pris)"/>
+		<Res id="stayUnknown" tr="Boende saknas"/>
+		<Res id="stayUnknownInfo" tr="Totalpriset saknar övernattning"/>
+		<Res id="anyStay" tr="Valfritt boende"/>
+		<Res id="station" tr="Station"/>
+		<Res id="anyStation" tr="Valfri station"/>
+		<Res id="stationTT" tr="Flygplats eller station som under Transport. Tomt gäller alla."/>
+		<Res id="line" tr="Linje"/>
+		<Res id="lineTT" tr="T.ex. 559 eller 559 + U7. Varje + lägger till ett fordon."/>
+		<Res id="useFor" tr="Gäller för"/>
+		<Res id="useBoth" tr="Båda hållen"/>
+		<Res id="useArrival" tr="Ankomst"/>
+		<Res id="useDeparture" tr="Avresa"/>
+		<Res id="price" tr="Pris"/>
+		<Res id="priceEUR" tr="Pris (EUR)"/>
+		<Res id="travel" tr="Restid"/>
+		<Res id="travelMin" tr="Restid (min)"/>
+		<Res id="waiting" tr="Väntetid"/>
+		<Res id="waitInline" tr="väntetid"/>
+		<Res id="waitMin" tr="Total väntetid (min)"/>
+		<Res id="colWaiting" tr="Väntetid (min)"/>
+		<Res id="colVehicles" tr="Antal fordon"/>
+		<Res id="sortFirst" tr="Sortera först efter"/>
+		<Res id="sortSecond" tr="sedan efter"/>
+		<Res id="allCities" tr="Alla städer"/>
+		<Res id="earliest" tr="Tidigaste utresa"/>
+		<Res id="latest" tr="Senaste hemresa"/>
+		<Res id="minNights" tr="Minst antal nätter"/>
+		<Res id="maxNights" tr="Högst antal nätter"/>
+		<Res id="maxCost" tr="Budget (EUR)"/>
+		<Res id="maxCostTT" tr="Högsta totalkostnad. 0 betyder ingen gräns."/>
+		<Res id="sortBy" tr="Ordna efter"/>
+		<Res id="transferBy" tr="Välj lokal transfer efter"/>
+		<Res id="useDates" tr="Begränsa datum"/>
+		<Res id="allStays" tr="Alla boenden"/>
+		<Res id="useTransfers" tr="Med lokal transfer"/>
+		<Res id="onlyFavorites" tr="Endast favoriter"/>
+		<Res id="btnSearch" tr="Sök"/>
+		<Res id="btnSearchTT" tr="Tillämpar filtren på alla kombinationer"/>
+		<Res id="btnFavorite" tr="Lägg till i favoriter"/>
+		<Res id="btnUnfavorite" tr="Ta bort favorit"/>
+		<Res id="btnFavoriteTT" tr="Favoriter sparas i planen"/>
+		<Res id="btnMap" tr="Visa på kartan"/>
+		<Res id="btnMapTT" tr="Visar rutten för den valda resan"/>
+		<Res id="btnPDF" tr="PDF-rapport"/>
+		<Res id="btnPDFTT" tr="Sparar kortet för den valda resan som PDF"/>
+		<Res id="sortCost" tr="Lägsta pris"/>
+		<Res id="sortLongest" tr="Längsta vistelsen"/>
+		<Res id="sortShortest" tr="Kortaste vistelsen"/>
+		<Res id="sortWaiting" tr="Minst väntetid"/>
+		<Res id="sortVehicles" tr="Minst antal fordon"/>
+		<Res id="nights" tr="Nätter"/>
+		<Res id="foundTrips" tr="Antal förslag:"/>
+		<Res id="noTrips" tr="Inga resor matchar filtren. Kontrollera datum, antal nätter och att staden har både ut- och hemresa."/>
+		<Res id="noFavorites" tr="Inga favoriter matchar filtren."/>
+		<Res id="tripCard" tr="Resekort"/>
+		<Res id="noTripSelected" tr="Välj ett reseförslag i tabellen."/>
+		<Res id="costBreakdown" tr="Kostnadsfördelning"/>
+		<Res id="costTickets" tr="Biljetter"/>
+		<Res id="costExtras" tr="Extra kostnader"/>
+		<Res id="costLodging" tr="Boende"/>
+		<Res id="costTransfers" tr="Lokal transfer"/>
+		<Res id="colOutbound" tr="Datum utresa"/>
+		<Res id="colReturn" tr="Datum hemresa"/>
+		<Res id="mapTrips" tr="Reseförslag"/>
+		<Res id="mapMissing" tr="Finns inte i katalogen:"/>
+		<Res id="mapAll" tr="Hela Europa"/>
+		<Res id="mapTrip" tr="Vald resa"/>
+		<Res id="mapAnimate" tr="Spela animation"/>
+		<Res id="mapAnimateTT" tr="Visar resan steg för steg"/>
+		<Res id="zoomIn" tr="Zooma in"/>
+		<Res id="zoomOut" tr="Zooma ut"/>
+		<Res id="previousMonth" tr="Föregående månad"/>
+		<Res id="nextMonth" tr="Nästa månad"/>
+		<Res id="today" tr="I dag"/>
+		<Res id="selectedTrip" tr="Vald resa"/>
+		<Res id="noTransports" tr="ingen transport angiven"/>
+		<Res id="month1" tr="Januari"/>
+		<Res id="month2" tr="Februari"/>
+		<Res id="month3" tr="Mars"/>
+		<Res id="month4" tr="April"/>
+		<Res id="month5" tr="Maj"/>
+		<Res id="month6" tr="Juni"/>
+		<Res id="month7" tr="Juli"/>
+		<Res id="month8" tr="Augusti"/>
+		<Res id="month9" tr="September"/>
+		<Res id="month10" tr="Oktober"/>
+		<Res id="month11" tr="November"/>
+		<Res id="month12" tr="December"/>
+		<Res id="weekday1" tr="mån"/>
+		<Res id="weekday2" tr="tis"/>
+		<Res id="weekday3" tr="ons"/>
+		<Res id="weekday4" tr="tor"/>
+		<Res id="weekday5" tr="fre"/>
+		<Res id="weekday6" tr="lör"/>
+		<Res id="weekday7" tr="sön"/>
+	</Translations>
+</DevRes>

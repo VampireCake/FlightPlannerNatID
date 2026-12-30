@@ -1,0 +1,29 @@
+<?xml version='1.0'?>
+<Regionals id="lv-LV">
+	<Numeric decSeparator="," thSeparator="."/>
+	<Date separator="." winShort="dd.mm.YYYY" winLong="dddd d. mmm YYYY" shortDM="dd.mm" shortY2="dd.mm.YY" shortY4="dd.mm.YYYY"/>
+	<Time separator=":" winShort="hh:mm:ss" winLong="hh:mm:ss.u" shortHMM="h:mm" shortHMMSS="h:mm::ss" shortHMMSSu="h::mm::ss.u"/>
+	<Days>
+		<Day name="svētdiena" shortName="Sv"/>
+		<Day name="pirmdiena" shortName="P"/>
+		<Day name="otrdiena" shortName="O"/>
+		<Day name="trešdiena" shortName="T"/>
+		<Day name="ceturtdiena" shortName="C"/>
+		<Day name="piektdiena" shortName="Pk"/>
+		<Day name="sestdiena" shortName="S"/>
+	</Days>
+	<Months>
+		<Month name="janvāris" shortName="jan"/>
+		<Month name="februāris" shortName="feb"/>
+		<Month name="marts" shortName="mar"/>
+		<Month name="aprīlis" shortName="apr"/>
+		<Month name="maijs" shortName="mai"/>
+		<Month name="jūnijs" shortName="jūn"/>
+		<Month name="jūlijs" shortName="jūl"/>
+		<Month name="augusts" shortName="aug"/>
+		<Month name="septembris" shortName="sep"/>
+		<Month name="oktobris" shortName="okt"/>
+		<Month name="novembris" shortName="nov"/>
+		<Month name="decembris" shortName="dec"/>
+	</Months>
+</Regionals>

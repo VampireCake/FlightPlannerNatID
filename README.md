@@ -1,70 +1,99 @@
-# Flight Planner v0.1.0
+# Flight Planner 1.0
 
-Desktop aplikacija zasnovana na natID SDK-u. Omogućava unos letova, pregled i uklanjanje unosa, rangiranje mogućih povratnih putovanja te čuvanje i učitavanje podataka.
+Desktop aplikacija (C++20, natID) koja za više gradova spaja polaske, povratke, smještaj i lokalni prevoz, pa prijedloge putovanja rangira po ukupnom trošku, dužini boravka, čekanju ili broju prevoznih sredstava. Radi za jednog putnika. Sve podatke unosi korisnik, aplikacija ništa ne preuzima s interneta.
 
-## Funkcionalnosti
+Projekat iz predmeta PZI. Autor: Vedad Kozica, AE2.
 
-- Unos polaznih i povratnih letova sa datumom, lokacijama i cijenom u EUR.
-- Dodatni troškovi i ukupne cijene računaju se u EUR.
-- Filtriranje i rangiranje putovanja po cijeni ili dužini boravka.
-- Čuvanje i učitavanje letova kroz meni **Letovi**.
-- Interfejs je preveden na bosanski, engleski, francuski, latvijski i švedski.
-- Windows taskbar ikona je u `res/PNG-like/ikonica.ico`.
+![Ekran Putovanja](docs/slike/ekran.png)
 
-## Potrebno za izradu
+![Karta s izabranim putovanjem](docs/slike/karta.png)
 
-- CMake 3.18 ili noviji.
-- C++20 kompajler. Na Windowsu se preporučuje Visual Studio sa instaliranim C++ desktop razvojnim alatima.
-- natID SDK, koji se ne isporučuje u ovom repozitoriju i mora biti dostupan zasebno.
+## Instalacija
 
-CMake podrazumijevano traži SDK u `%USERPROFILE%\\natID.SDK` na Windowsu, odnosno `$HOME/natID.SDK` na Linuxu i macOS-u. Drugu lokaciju možeš navesti kroz `NATID_SDK_ROOT`.
+Sa stranice [Releases](https://github.com/VampireCake/FlightPlannerNatID/releases) preuzmi ZIP za Windows, raspakuj ga i pokreni **Install_Flight Planner.exe**. Oba fajla iz ZIP-a moraju ostati u istom folderu. Ako na računaru nema Microsoftovog C++ runtime-a, instalater ga ponudi za preuzimanje. natID nije potreban.
 
-## Izrada
+Na početku se bira jezik instalacije. Ako je starija verzija već instalirana, setup je sam zamijeni. Pošto instalater nije digitalno potpisan, Windows može prikazati upozorenje "Windows protected your PC": klikni **More info**, pa **Run anyway**.
 
-Iz osnovnog direktorija repozitorija pokrenuti:
+Za uklanjanje pokreni `Uninstall.cmd` iz foldera programa ili koristi Settings → Apps. Sačuvani planovi ostaju u `%LOCALAPPDATA%\FlightPlannerNatID`.
 
-```powershell
+## Šta može
+
+- **Gradovi**: katalog 197 gradova i 213 aerodroma s koordinatama, okvirna cijena noćenja. Kolona Stanje kaže šta gradu nedostaje.
+- **Prevoz**: polazne i povratne opcije (avion, autobus, voz, brod, drugo) s cijenom i dodatnim troškovima. Polazak i povratak se unose jednom formom.
+- **Smještaji**: više alternativa za isti grad.
+- **Lokalni prevoz**: npr. linija 559 od aerodroma do hotela, s cijenom, vožnjom, čekanjem i brojem prevoznih sredstava.
+- **Putovanja**: filteri (datumi, noćenja, budžet), pet načina rangiranja, omiljena putovanja, kartica s obračunom i PDF izvještaj.
+- **Karta Evrope** (canvas): avion ide lukom, a autobus, voz i brod pravom linijom. Za cilj van Evrope linija izlazi s karte u tom smjeru. Zumiranje, pomjeranje i animacija puta korak po korak.
+- **Kalendar** (canvas): svi polasci i povratci po danima i trajanje izabranog putovanja.
+- **Plan je SQLite datoteka**: svaka izmjena se odmah čuva; može se praviti novi plan, otvoriti drugi i sačuvati kopija.
+- **Dijeljenje**: plan ili jedno putovanje se kopira kao kratak tekst i pošalje porukom; primalac ga uveze kao novi plan.
+- CSV izvoz i uvoz prevoza, CSV izvoz rezultata.
+- Uputstvo u samoj aplikaciji, svijetla i tamna tema.
+- Jezici: bosanski, engleski, njemački, francuski, švedski, latvijski.
+
+Uputstvo za korisnika: [docs/UPUTSTVO.md](docs/UPUTSTVO.md). Objašnjenje koda: [docs/VODIC_KROZ_KOD.md](docs/VODIC_KROZ_KOD.md).
+
+## Kompajliranje
+
+Potrebno: CMake 3.18+, kompajler s C++20 (Windows: Visual Studio s C++ alatima) i natID.
+
+1. Folderi `natID.SDK` i `natID.Utils` moraju biti u korisničkom folderu (Windows: `C:\Users\ime`).
+2. Sa stranice [natID Releases](https://github.com/idzafic/natID/releases) preuzmi `bin_*` arhivu za svoj sistem i raspakuj je u `natID.SDK/bin`. Verzija biblioteka mora odgovarati verziji SDK-a.
+   Na Windowsu treba i folder `natID.SDK\bin\GTK`. Nalazi se samo u arhivi `natIDSDKAllInOne_win_x64_*` (posljednja je u izdanju 4.2.0). Bez njega se projekat kompajlira, ali se program ne pokreće (greška `0xc0000135`).
+3. U folderu projekta:
+
+```
 cmake -S . -B build
 cmake --build build --config Release
 ```
 
-Ako SDK nije u podrazumijevanoj lokaciji:
+U Visual Studiju: otvori `build/FlightPlannerSol.sln` (ili `.slnx`) i pokreni `appFlightPlanner`. Na Linuxu i macOS-u dodaj `-DCMAKE_BUILD_TYPE=Release` prvoj naredbi. Drugu lokaciju SDK-a zadaje `-DNATID_SDK_ROOT=...`.
 
-```powershell
-cmake -S . -B build -DNATID_SDK_ROOT="C:/putanja/do/natID.SDK"
-cmake --build build --config Release
+Ako si ranije imao `build` folder iz verzije 0.1, obriši ga prije prvog kompajliranja.
+
+## Testovi
+
+```
+cmake -S . -B build -DFLIGHTPLANNER_BUILD_TESTS=ON
+cmake --build build --config Release --target coreTests
 ```
 
-## Podaci
+Pokreni `coreTests` s putanjom do `res/data` kao argumentom. Testovi provjeravaju obračun, filtere, izbor lokalnog prevoza, katalog, CSV, kod za dijeljenje i pravu bazu. Na Windowsu `natID.SDK\bin` mora biti u `PATH`.
 
-Baza je tekstualna datoteka u korisničkom direktoriju podataka: na Windowsu `%LOCALAPPDATA%\FlightPlannerNatID\flights.txt`, na macOS-u `~/Library/Application Support/FlightPlannerNatID/flights.txt`, a na Linuxu `$XDG_DATA_HOME/FlightPlannerNatID/flights.txt` ili `~/.local/share/FlightPlannerNatID/flights.txt`. Aplikacija prvo traži podatke na toj novoj lokaciji, a pri učitavanju podržava i raniju putanju `../data/flights.txt`.
+## Pravljenje setupa
 
-- **Sačuvaj** prepisuje datoteku letovima koji su trenutno u aplikaciji.
-- **Učitaj** dodaje letove iz datoteke postojećim letovima u aplikaciji. Ponovljeno učitavanje iste datoteke ponovo dodaje iste letove.
-- Svaki red sadrži smjer (`D` ili `R`), datum u ISO formatu, polaznu i odredišnu lokaciju pod navodnicima te cijenu karte i dodatni trošak.
+| Sistem | Naredba | Rezultat |
+|---|---|---|
+| Windows | `powershell -ExecutionPolicy Bypass -File setup\makeSetup.ps1` | MSI i `Install_Flight Planner.exe`, koji idu zajedno |
+| macOS | `sh setup/makeSetup.sh` | .pkg |
+| Linux | `sh setup/makeSetup.sh` (potreban `patchelf`) | .deb |
 
-## Poznata ograničenja v0.1
+U Visual Studiju se MSI pravi i bez komandne linije: izaberi **Release**, pa Build na projektu `setup`.
 
-- Promjena jezika u trenutno aktivnom prozoru još nije riješena; izabrani jezik postaje vidljiv nakon ponovnog pokretanja aplikacije.
-- Ako je datoteka neispravna, učitavanje se odbija bez djelimičnog dodavanja letova.
-- Projekat koristi natID SDK koji se ne isporučuje u ovom direktoriju.
+Skripte naprave Release verziju i pozovu natID `SetupCollector`. Rezultat je u folderu `setup-output`, koji se pri svakom pokretanju pravi iznova. Instalacija se pravi na sistemu za koji je namijenjena.
 
-## Resursi
+natID SDK nema `Regionals` datoteke za švedski i latvijski, pa ih skripta doda iz `setup/Regionals` u privremenu kopiju. Sam SDK se ne mijenja. Na Windowsu `setup/styleSetup.ps1` zatim uredi gotov MSI: izgled prozora, izbor jezika i tekstovi iz `setup/setupTexts.txt`.
 
-`ikonica.ico` se koristi za Windows aplikaciju. `ikonicaVec.svg` i `image.png` su dodatni vizuelni resursi. PNG ilustracija nije postavljena u glavni unosni ekran jer bi zauzimala prostor potreban kontrolama; može se iskoristiti na budućem početnom ili „O aplikaciji“ prikazu.
+## Struktura
 
-## Izdanje instalacije
+| Dio | Datoteke |
+|---|---|
+| Podaci | `Model.h`, `Format`, `PlaceCatalog` |
+| Obračun i rangiranje | `TripPlanner` |
+| Dijeljenje | `ShareCode`, `Csv` |
+| Baza i otvoreni plan | `Database`, `PlanStore`, `res/data/schema.sql` |
+| Canvas | `MapPainter`, `TripPainter`, `CalendarPainter`, `GuidePainter`, `SideBar.h`, `Drawing.h` |
+| Ekrani | `ViewCities.h`, `ViewTransports.h`, `ViewStays.h`, `ViewTransfers.h`, `ViewTrips.h`, `ViewMap.h`, `ViewCalendar.h`, `ViewGuide.h` |
+| Prozor i datoteke | `MainWindow.h`, `MainView.h`, `MenuBar.h`, `ToolBar.h`, `DialogSettings.h`, `DialogCode.h` |
 
-Na Windowsu su potrebni Visual Studio C++ alati, CMake 3.18+, Inno Setup 6 ili 7 i natID SDK. Jednom skriptom se gradi Release aplikacija, staging direktorij i instalacijski paket:
+Prevodi se mijenjaju u `tools/make_translations.py`, prazan plan i primjer u `tools/make_plans.py`, a obrisi država i katalog u `tools/make_map_data.py`.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File installer/build-setup.ps1
-```
+## Poznata ograničenja
 
-Ako SDK nije u `%USERPROFILE%\natID.SDK`, navedi njegov direktorij:
+- Mjesto koje nije u katalogu ne može se nacrtati; iznad liste na karti piše koje nedostaje.
+- Datumi se na svim jezicima pišu kao dd.mm.gggg, jer ih tako prikazuju natID polja za datum.
+- Letovi sačuvani u verziji 0.1 (`flights.txt`) ne učitavaju se u novu bazu.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File installer/build-setup.ps1 -NatIdSdkRoot "C:/putanja/do/natID.SDK"
-```
+## Izvori podataka
 
-Skripta preuzima Microsoft Visual C++ x64 runtime sa zvanične Microsoft adrese i provjerava digitalni potpis prije nego što ga uključi. Staging uključuje Release DLL-ove natID/GTK, GTK runtime podatke, natID `Common` resurse, aplikacijske prevode i pokretač koji postavlja potrebne putanje. Instalacijski paket se pravi u `installer-output/FlightPlanner-Setup-0.1.0.exe`. Izlazne build datoteke i setup se ne čuvaju u izvornom kodu; setup treba dodati kao asset uz GitHub Release.
+Obrisi država: Natural Earth (public domain); sporne granice Kosova i Krima su isprekidane. Gradovi: [GeoNames](https://www.geonames.org) (CC BY 4.0). Aerodromi: [OpenFlights](https://openflights.org/data) (ODbL).

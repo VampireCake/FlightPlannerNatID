@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DevRes>
+	<Translations>
+		<Res id="appTitle" tr="Flight Planner"/>
+		<Res id="menuApp" tr="Lietotne"/>
+		<Res id="menuPlan" tr="Plāns"/>
+		<Res id="menuView" tr="Skats"/>
+		<Res id="menuExchange" tr="Eksports un imports"/>
+		<Res id="menuHelp" tr="Palīdzība"/>
+		<Res id="settings" tr="Iestatījumi"/>
+		<Res id="quit" tr="Iziet"/>
+		<Res id="planNew" tr="Jauns plāns"/>
+		<Res id="planOpen" tr="Atvērt plānu"/>
+		<Res id="planSaveAs" tr="Saglabāt plānu kā"/>
+		<Res id="planExample" tr="Atvērt piemēru"/>
+		<Res id="tbNew" tr="Jauns"/>
+		<Res id="tbOpen" tr="Atvērt"/>
+		<Res id="tbSaveAs" tr="Saglabāt kā"/>
+		<Res id="tbPDF" tr="PDF"/>
+		<Res id="open" tr="Atvērt"/>
+		<Res id="cities" tr="Pilsētas"/>
+		<Res id="transport" tr="Transports"/>
+		<Res id="stays" tr="Naktsmītnes"/>
+		<Res id="transfers" tr="Transfēri"/>
+		<Res id="trips" tr="Ceļojumi"/>
+		<Res id="map" tr="Karte"/>
+		<Res id="calendar" tr="Kalendārs"/>
+		<Res id="tripPDF" tr="Ceļojuma pārskats (PDF)"/>
+		<Res id="mapPDF" tr="Karte PDF formātā"/>
+		<Res id="exportTrips" tr="Eksportēt rezultātus (CSV)"/>
+		<Res id="exportTransports" tr="Eksportēt transportu (CSV)"/>
+		<Res id="planMine" tr="Atvērt manu plānu"/>
+		<Res id="copyPlan" tr="Kopēt plāna kodu"/>
+		<Res id="copyTrip" tr="Kopēt izvēlētā ceļojuma kodu"/>
+		<Res id="pasteCode" tr="Importēt no koda"/>
+		<Res id="pasteCodeSave" tr="Saglabāt saņemto plānu kā"/>
+		<Res id="codeCopied" tr="Kods nokopēts"/>
+		<Res id="codeCopiedInfo" tr="Ielīmē to ziņā. Saņēmējs nokopē ziņu un izvēlnē Eksports un imports izvēlas Importēt no koda.
+Rakstzīmes:"/>
+		<Res id="codeHint" tr="Ielīmē saņemto ziņu vai tikai kodu (Ctrl+V):"/>
+		<Res id="errCode" tr="Kods ir nederīgs vai nepilnīgs. Tas sākas ar PLAN1-."/>
+		<Res id="importTransports" tr="Importēt transportu (CSV)"/>
+		<Res id="guide" tr="Pamācība"/>
+		<Res id="helpTitle" tr="Kā lietot Flight Planner"/>
+		<Res id="helpInfo" tr="Noklikšķini uz kartītes, lai atvērtu ekrānu."/>
+		<Res id="helpBasic" tr="Pamata soļi"/>
+		<Res id="helpOptional" tr="Pēc izvēles"/>
+		<Res id="helpView" tr="Skatīt un dalīties"/>
+		<Res id="helpCities" tr="Izvēlies pilsētu no kataloga, ievadi aptuveno nakts cenu un noklikšķini uz Pievienot. Kolonna Statuss rāda, kā vēl trūkst."/>
+		<Res id="helpTransport" tr="Ievadi cenu un datumu turp un atpakaļ. No un Uz aizpildās paši; maini tos tikai citai lidostai vai stacijai."/>
+		<Res id="helpTrips" tr="Lietotne savieno katru braucienu turp ar katru atpakaļ un kārto pēc cenas vai ilguma. Noklikšķini uz rindas, lai redzētu izmaksas. Ceļojumu var atzīmēt kā iecienītu vai saglabāt PDF."/>
+		<Res id="helpStays" tr="Ja vēlies, pievieno konkrētas viesnīcas vai hosteļus. Tad lētākais aizstāj aptuveno nakts cenu."/>
+		<Res id="helpTransfers" tr="Ja vēlies, pievieno ceļu no lidostas līdz naktsmītnei, piem., 559. autobuss, ar cenu, laiku un gaidīšanu. Izvēlies svarīgāko: cena, gaidīšana vai transportlīdzekļu skaits."/>
+		<Res id="helpMap" tr="Rāda izvēlēto ceļojumu. Peles ritenis tuvina, vilkšana pārvieto karti, un animācija rāda ceļu soli pa solim."/>
+		<Res id="helpCalendar" tr="Rāda dienas ar transportu un izvēlētā ceļojuma ilgumu. Noklikšķini uz dienas, lai redzētu, kas tad izbrauc."/>
+		<Res id="shareTitle" tr="Kopīgo plānu"/>
+		<Res id="helpShare" tr="Izvēlnē Eksports un imports izvēlies Kopēt plāna kodu un nosūti to. Saņēmējs izvēlas Importēt no koda, un plāns atveras atsevišķi."/>
+		<Res id="aboutLine" tr="Flight Planner 1.0  ·  Projekts kursā PZI  ·  Autors: Vedad Kozica, AE2"/>
+		<Res id="about" tr="Par lietotni"/>
+		<Res id="language" tr="Valoda"/>
+		<Res id="homeCity" tr="Mana pilsēta"/>
+		<Res id="homeCityTT" tr="Tiek piedāvāta kā sākumpunkts, ievadot transportu"/>
+		<Res id="toolbarLabels" tr="Rādīt rīkjoslas uzrakstus"/>
+		<Res id="restartTitle" tr="Valoda mainīta"/>
+		<Res id="restartInfo" tr="Jaunā valoda būs redzama pēc restartēšanas. Restartēt tagad?"/>
+		<Res id="restartYes" tr="Restartēt"/>
+		<Res id="restartNo" tr="Vēlāk"/>
+		<Res id="btnAdd" tr="Pievienot"/>
+		<Res id="btnAddTT" tr="Pievieno jaunu ierakstu ar formas datiem"/>
+		<Res id="newRow" tr="+ Jauns"/>
+		<Res id="btnUpdate" tr="Saglabāt izmaiņas"/>
+		<Res id="btnUpdateTT" tr="Maina tabulā izvēlēto ierakstu"/>
+		<Res id="btnDelete" tr="Dzēst"/>
+		<Res id="btnDeleteTT" tr="Dzēš tabulā izvēlēto ierakstu"/>
+		<Res id="btnClear" tr="Notīrīt formu"/>
+		<Res id="btnClearTT" tr="Iztukšo laukus jaunam ierakstam"/>
+		<Res id="statusAdded" tr="Ieraksts pievienots."/>
+		<Res id="statusUpdated" tr="Izmaiņas saglabātas."/>
+		<Res id="statusDeleted" tr="Ieraksts dzēsts."/>
+		<Res id="deleteTitle" tr="Dzēst ierakstu?"/>
+		<Res id="deleteInfo" tr="To nevar atsaukt."/>
+		<Res id="deleteCityInfo" tr="Tiks dzēsts arī viss šīs pilsētas transports, naktsmītnes un vietējais transports. To nevar atsaukt."/>
+		<Res id="deleteStayInfo" tr="Tiks dzēsts arī ar šo naktsmītni saistītais vietējais transports. To nevar atsaukt."/>
+		<Res id="errDatabase" tr="Izmaiņas netika ierakstītas datubāzē."/>
+		<Res id="errName" tr="Ievadi nosaukumu."/>
+		<Res id="errCityExists" tr="Šī pilsēta jau ir plānā."/>
+		<Res id="errNoCity" tr="Vispirms pievieno pilsētu sadaļā Pilsētas."/>
+		<Res id="errPlaces" tr="Ievadi sākumpunktu un galamērķi."/>
+		<Res id="errDate" tr="Ievadi derīgu datumu."/>
+		<Res id="errPrice" tr="Biļetes cenai jābūt lielākai par nulli."/>
+		<Res id="errMinutes" tr="Ievadi brauciena ilgumu minūtēs."/>
+		<Res id="errNights" tr="Minimālais nakšu skaits pārsniedz maksimālo."/>
+		<Res id="errDateRange" tr="Vēlākajai atgriešanās reizei jābūt pēc agrākās izbraukšanas."/>
+		<Res id="errOpenTitle" tr="Plāns netika atvērts"/>
+		<Res id="errOpenInfo" tr="Fails nav šīs lietotnes plāns vai to nevar nolasīt."/>
+		<Res id="typePlan" tr="Ceļojuma plāns"/>
+		<Res id="typeCSV" tr="CSV tabula"/>
+		<Res id="typePDF" tr="PDF dokuments"/>
+		<Res id="errSaveFile" tr="Fails netika saglabāts"/>
+		<Res id="fileSaved" tr="Fails saglabāts"/>
+		<Res id="importedRows" tr="Pievienoti transporta varianti:"/>
+		<Res id="importBadLines" tr="Izlaistas nederīgas rindas:"/>
+		<Res id="step1" tr="1. solis no 3: izvēlies pilsētu katalogā, ievadi nakts cenu un spied Pievienot."/>
+		<Res id="step2" tr="2. solis no 3: sadaļā Transports pievieno braucienu turp un atpakaļ."/>
+		<Res id="step3" tr="3. solis no 3: salīdzini piedāvājumus sadaļā Ceļojumi. Vairāk pilsētu dod plašāku izvēli."/>
+		<Res id="openCities" tr="Atvērt Pilsētas"/>
+		<Res id="openTransport" tr="Atvērt Transportu"/>
+		<Res id="openTrips" tr="Atvērt Ceļojumus"/>
+		<Res id="guideTitle" tr="Pirmais piedāvājums 3 soļos"/>
+		<Res id="guideStep1" tr="Pievieno pilsētu"/>
+		<Res id="guideInfo1" tr="Pilsētas: izvēlies katalogā un ievadi nakts cenu"/>
+		<Res id="guideStep2" tr="Pievieno braucienu turp un atpakaļ"/>
+		<Res id="guideInfo2" tr="Transports: abus ievada reizē"/>
+		<Res id="guideStep3" tr="Salīdzini ceļojumus"/>
+		<Res id="guideInfo3" tr="Piedāvājumi parādās šeit, lētākais pirmais"/>
+		<Res id="cityStatus" tr="Statuss"/>
+		<Res id="placeFrom" tr="No (lidosta, stacija)"/>
+		<Res id="placeTo" tr="Uz (lidosta, stacija)"/>
+		<Res id="routePlaceTT" tr="Precīza izbraukšanas vai ierašanās vieta. Parasti pati pilsēta, dažreiz cita lidosta, piem., Bergamo Milānai."/>
+		<Res id="cityStatusTT" tr="Rāda, kā vēl trūkst. Kombinācija ir viens brauciens turp ar vienu atpakaļ."/>
+		<Res id="cityReady" tr="Gatavs, kombinācijas:"/>
+		<Res id="cityNoPrice" tr="bez nakts cenas"/>
+		<Res id="cityNoTransport" tr="Trūkst transporta"/>
+		<Res id="cityNoOutbound" tr="Trūkst brauciena turp"/>
+		<Res id="cityNoReturn" tr="Trūkst brauciena atpakaļ"/>
+		<Res id="cityWrongDates" tr="Visi atpakaļbraucieni ir pirms izbraukšanas"/>
+		<Res id="showPosition" tr="Rādīt koordinātas (pilsētai ārpus kataloga)"/>
+		<Res id="statusNoPosition" tr="Pilsēta pievienota, bet tās nav katalogā, tāpēc bez koordinātām tā nav redzama kartē."/>
+		<Res id="statusAddedBoth" tr="Braucieni turp un atpakaļ pievienoti."/>
+		<Res id="withReturn" tr="Pievienot arī atpakaļceļu pa to pašu maršrutu"/>
+		<Res id="returnDate" tr="Atpakaļceļa datums"/>
+		<Res id="returnTicket" tr="Atpakaļceļa biļete (EUR)"/>
+		<Res id="returnExtra" tr="Papildus atpakaļ (EUR)"/>
+		<Res id="errReturnDate" tr="Atpakaļceļš nevar būt pirms izbraukšanas."/>
+		<Res id="errDuplicate" tr="Šāda iespēja jau ir. Vēl vienam atpakaļceļam izvēlies atpakaļ virzienu."/>
+		<Res id="city" tr="Pilsēta"/>
+		<Res id="country" tr="Valsts"/>
+		<Res id="note" tr="Piezīme"/>
+		<Res id="nightPrice" tr="Nakts cena"/>
+		<Res id="nightPriceEUR" tr="Nakts cena (EUR)"/>
+		<Res id="nightPriceTT" tr="Aptuvena cena. Tiek lietota, līdz pilsētai ievadīta konkrēta naktsmītne."/>
+		<Res id="fromCatalog" tr="No kataloga"/>
+		<Res id="chooseCity" tr="Izvēlies pilsētu..."/>
+		<Res id="latitude" tr="Platums"/>
+		<Res id="longitude" tr="Garums"/>
+		<Res id="showAllCities" tr="Rādīt visas pilsētas"/>
+		<Res id="direction" tr="Virziens"/>
+		<Res id="outbound" tr="Turp"/>
+		<Res id="return" tr="Atpakaļ"/>
+		<Res id="kind" tr="Veids"/>
+		<Res id="plane" tr="Lidmašīna"/>
+		<Res id="bus" tr="Autobuss"/>
+		<Res id="train" tr="Vilciens"/>
+		<Res id="ship" tr="Kuģis"/>
+		<Res id="metro" tr="Metro"/>
+		<Res id="tram" tr="Tramvajs"/>
+		<Res id="taxi" tr="Taksometrs"/>
+		<Res id="walk" tr="Kājām"/>
+		<Res id="other" tr="Cits"/>
+		<Res id="colFrom" tr="No"/>
+		<Res id="colTo" tr="Uz"/>
+		<Res id="date" tr="Datums"/>
+		<Res id="dateFormat" tr="Datums (dd.mm.gggg)"/>
+		<Res id="dates" tr="Datumi"/>
+		<Res id="ticket" tr="Biļete"/>
+		<Res id="ticketEUR" tr="Biļetes cena (EUR)"/>
+		<Res id="extra" tr="Papildus"/>
+		<Res id="extraEUR" tr="Papildu izmaksas (EUR)"/>
+		<Res id="extraTT" tr="Bagāža, sēdvieta, rezervācijas maksa"/>
+		<Res id="total" tr="Kopā"/>
+		<Res id="stay" tr="Naktsmītne"/>
+		<Res id="stayName" tr="Naktsmītnes nosaukums"/>
+		<Res id="staysInfo" tr="Papildu ievade: vairākas izvēles vienai pilsētai. Tās aizstāj aptuveno nakts cenu."/>
+		<Res id="stayEstimate" tr="Naktsmītne (aptuvena cena)"/>
+		<Res id="stayUnknown" tr="Naktsmītne nav ievadīta"/>
+		<Res id="stayUnknownInfo" tr="Kopsumma neietver naktsmītni"/>
+		<Res id="anyStay" tr="Jebkura naktsmītne"/>
+		<Res id="station" tr="Stacija"/>
+		<Res id="anyStation" tr="Jebkura stacija"/>
+		<Res id="stationTT" tr="Lidosta vai stacija kā sadaļā Transports. Tukšs lauks der visām."/>
+		<Res id="line" tr="Līnija"/>
+		<Res id="lineTT" tr="Piem., 559 vai 559 + U7. Katrs + pievieno vēl vienu transportlīdzekli."/>
+		<Res id="useFor" tr="Der"/>
+		<Res id="useBoth" tr="Abiem virzieniem"/>
+		<Res id="useArrival" tr="Ierašanās"/>
+		<Res id="useDeparture" tr="Izbraukšana"/>
+		<Res id="price" tr="Cena"/>
+		<Res id="priceEUR" tr="Cena (EUR)"/>
+		<Res id="travel" tr="Brauciens"/>
+		<Res id="travelMin" tr="Brauciens (min)"/>
+		<Res id="waiting" tr="Gaidīšana"/>
+		<Res id="waitInline" tr="gaidīšana"/>
+		<Res id="waitMin" tr="Kopējā gaidīšana (min)"/>
+		<Res id="colWaiting" tr="Gaidīšana (min)"/>
+		<Res id="colVehicles" tr="Transportlīdzekļu skaits"/>
+		<Res id="sortFirst" tr="Vispirms kārtot pēc"/>
+		<Res id="sortSecond" tr="pēc tam pēc"/>
+		<Res id="allCities" tr="Visas pilsētas"/>
+		<Res id="earliest" tr="Agrākā izbraukšana"/>
+		<Res id="latest" tr="Vēlākā atgriešanās"/>
+		<Res id="minNights" tr="Minimums naktis"/>
+		<Res id="maxNights" tr="Maksimums naktis"/>
+		<Res id="maxCost" tr="Budžets (EUR)"/>
+		<Res id="maxCostTT" tr="Lielākās kopējās izmaksas. 0 nozīmē bez ierobežojuma."/>
+		<Res id="sortBy" tr="Sakārtot pēc"/>
+		<Res id="transferBy" tr="Vietējo transportu izvēlēties pēc"/>
+		<Res id="useDates" tr="Ierobežot datumus"/>
+		<Res id="allStays" tr="Visas naktsmītnes"/>
+		<Res id="useTransfers" tr="Ar vietējo transportu"/>
+		<Res id="onlyFavorites" tr="Tikai izlase"/>
+		<Res id="btnSearch" tr="Meklēt"/>
+		<Res id="btnSearchTT" tr="Lieto filtrus visām kombinācijām"/>
+		<Res id="btnFavorite" tr="Pievienot izlasei"/>
+		<Res id="btnUnfavorite" tr="Noņemt no izlases"/>
+		<Res id="btnFavoriteTT" tr="Izlase tiek glabāta plānā"/>
+		<Res id="btnMap" tr="Rādīt kartē"/>
+		<Res id="btnMapTT" tr="Rāda izvēlētā ceļojuma maršrutu"/>
+		<Res id="btnPDF" tr="PDF pārskats"/>
+		<Res id="btnPDFTT" tr="Saglabā izvēlētā ceļojuma kartīti PDF formātā"/>
+		<Res id="sortCost" tr="Zemākā cena"/>
+		<Res id="sortLongest" tr="Ilgākā uzturēšanās"/>
+		<Res id="sortShortest" tr="Īsākā uzturēšanās"/>
+		<Res id="sortWaiting" tr="Mazākā gaidīšana"/>
+		<Res id="sortVehicles" tr="Mazāk pārsēšanos"/>
+		<Res id="nights" tr="Naktis"/>
+		<Res id="foundTrips" tr="Atrasti piedāvājumi:"/>
+		<Res id="noTrips" tr="Filtriem neatbilst neviens ceļojums. Pārbaudi datumus, nakšu skaitu un vai pilsētai ir abi virzieni."/>
+		<Res id="noFavorites" tr="Filtriem neatbilst neviens izlases ceļojums."/>
+		<Res id="tripCard" tr="Ceļojuma kartīte"/>
+		<Res id="noTripSelected" tr="Izvēlies ceļojuma piedāvājumu tabulā."/>
+		<Res id="costBreakdown" tr="Izmaksu sadalījums"/>
+		<Res id="costTickets" tr="Biļetes"/>
+		<Res id="costExtras" tr="Papildu izmaksas"/>
+		<Res id="costLodging" tr="Naktsmītne"/>
+		<Res id="costTransfers" tr="Transfēri"/>
+		<Res id="colOutbound" tr="Izbraukšanas datums"/>
+		<Res id="colReturn" tr="Atgriešanās datums"/>
+		<Res id="mapTrips" tr="Ceļojumu piedāvājumi"/>
+		<Res id="mapMissing" tr="Nav katalogā:"/>
+		<Res id="mapAll" tr="Visa Eiropa"/>
+		<Res id="mapTrip" tr="Izvēlētais ceļojums"/>
+		<Res id="mapAnimate" tr="Palaist animāciju"/>
+		<Res id="mapAnimateTT" tr="Rāda ceļojumu soli pa solim"/>
+		<Res id="zoomIn" tr="Tuvināt"/>
+		<Res id="zoomOut" tr="Tālināt"/>
+		<Res id="previousMonth" tr="Iepriekšējais mēnesis"/>
+		<Res id="nextMonth" tr="Nākamais mēnesis"/>
+		<Res id="today" tr="Šodien"/>
+		<Res id="selectedTrip" tr="Izvēlētais ceļojums"/>
+		<Res id="noTransports" tr="transports nav ievadīts"/>
+		<Res id="month1" tr="Janvāris"/>
+		<Res id="month2" tr="Februāris"/>
+		<Res id="month3" tr="Marts"/>
+		<Res id="month4" tr="Aprīlis"/>
+		<Res id="month5" tr="Maijs"/>
+		<Res id="month6" tr="Jūnijs"/>
+		<Res id="month7" tr="Jūlijs"/>
+		<Res id="month8" tr="Augusts"/>
+		<Res id="month9" tr="Septembris"/>
+		<Res id="month10" tr="Oktobris"/>
+		<Res id="month11" tr="Novembris"/>
+		<Res id="month12" tr="Decembris"/>
+		<Res id="weekday1" tr="P"/>
+		<Res id="weekday2" tr="O"/>
+		<Res id="weekday3" tr="T"/>
+		<Res id="weekday4" tr="C"/>
+		<Res id="weekday5" tr="Pk"/>
+		<Res id="weekday6" tr="S"/>
+		<Res id="weekday7" tr="Sv"/>
+	</Translations>
+</DevRes>

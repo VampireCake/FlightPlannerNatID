@@ -1,18 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<DevRes regionals="Common/Regionals">
-    <Langs>
-        <Lang id="en" name="English"/>
-        <Lang id="ba" name="Bosanski"/>
-        <Lang id="se" name="Svenska"/>
-        <Lang id="fr" name="Français"/>
-        <Lang id="lv" name="Latviešu"/>
-    </Langs>
-    <ArtWork>
-        <Config path="Common/ResConfigs/natGUI.xml"/>
-        <Config path=":main.xml"/>
-    </ArtWork>
-    <Translation>
-        <Config path=":tr/%s/natGUI.xml"/>
-        <Config path=":tr/%s/main.xml"/>
-    </Translation>
+<DevRes regionals="Common/Regionals"
+		displayName="Flight Planner"
+		maintainer="Vedad Kozica"
+		email=""
+		homePage="https://github.com/VampireCake/FlightPlannerNatID"
+		majorVersion="1"
+		minorVersion="0"
+		versionDate="2026-12-29"
+		comment="Projekat iz predmeta PZI. Autor: Vedad Kozica, AE2.
+Poređenje povratnih putovanja: prevoz, smještaj i lokalni prevoz.
+Napravljeno pomoću natID frameworka.
+Obrisi država: Natural Earth. Gradovi: GeoNames.org (CC BY 4.0). Aerodromi: OpenFlights.org (ODbL).">
+	<Langs>
+		<Lang id="BA" name="Bosanski"/>
+		<Lang id="EN" name="English"/>
+		<Lang id="DE" name="Deutsch"/>
+		<Lang id="FR" name="Français"/>
+		<Lang id="SE" name="Svenska"/>
+		<Lang id="LV" name="Latviešu"/>
+	</Langs>
+	<ArtWork>
+		<Config path="Common/ResConfigs/natGUI.xml"/>
+		<Config path=":main.xml"/>
+	</ArtWork>
+	<Translation>
+		<Config path=":tr/natGUI_%s.xml"/>
+		<Config path=":tr/main_%s.xml"/>
+	</Translation>
 </DevRes>
